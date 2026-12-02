@@ -182,6 +182,54 @@ The payer-count filter alone is worth having: on the 20k run it takes the domina
 
 One more thing the check surfaced: the hot-wallet change of 11 October altered the default run's output (the funding cushion is drawn differently), so the weekly run of 18 October will not match `examples/afg-2k` byte for byte. The examples are dated and stay as they were generated; determinism holds for a fixed generator version, which is all it ever meant.
 
+## What 2 December 2026 found: the sizes agents really use
+
+The configurations above move tens and hundreds of dollars. The live ledger does not. Read on 2 December 2026:
+
+- The median counted payment of the last 90 days is 0.045 USD (3,161,852 payments). 82% are under 10 cents. A random sample of 399 of these payments, read from the chain's own receipts, gave the same median.
+- The median agent wallet holds 0.25 USD counting its gas ETH (7,986 wallets), and under one cent in USDC alone (400 of them read from the chain).
+- Payments of 250 USD and more are 0.2% of the count and 60% of the dollars.
+
+The published drain rule looks at payments of 250 USD and more. At the sizes most wallets use, an amount cannot separate a theft from use: a wallet that is funded just in time empties itself all day. So this round adds a population at the measured sizes, the shapes a theft has at those sizes, the look-alikes that are no harm, and two candidate rules that look at shape instead of amount.
+
+**New in the generator.** All of it is optional. A configuration without the new keys writes the same files as before; `config/afg-2k.json` was checked byte for byte against the weekly run of 29 November.
+
+- `population.balance_bands`: what wallets hold, in bands with a share each. A band is `hot` (funded just in time, holds nothing), `float` (a small float, topped up by an amount of the band when it runs dry) or `funded` (holds a balance).
+- On a normal-model row: `main_from` (`small`, `mid` or `rich`: which wallets make these payments) and `pay_only_sellers`. On `x402_micro`: `rare_seller_share`, the share of payments that go to a seller nobody else uses.
+- `population.stops_share`: that share of the wallets no pattern uses simply stops at a random moment, as most real agents do. Without it, silence after a payment would be a mark only the injected shapes carry.
+- Seven shapes: `sweep_unit`, `gasless_sweep` and `sweep_campaign` (harmful), `own_cashout`, `one_time_fee`, `bridge_exit` and `seller_stopped_buyers` (no harm).
+- A new output file `receivers.jsonl` and the table `sim_receiver_kind`: what each outside address is.
+
+**Two candidates** in `lib/candidates.mjs`. They run nowhere but here.
+
+- `swept_to_unit`: a payment of a cent or more that leaves the wallet at exactly zero, to an address it never paid, which nobody ever paid twice and whose incoming amounts differ, from a wallet with three earlier payments that then stays silent for seven days.
+- `sweep_collector`: an address paid once each by at least five wallets that then stay silent for seven days, those being at least 60% of the wallets that paid it, with the most frequent amount covering at most 40%.
+
+**The run** `config/afg-2k-micro.json` (seed 20261202; report in `examples/afg-2k-micro/`). Every payment labelled as a harmful take, by its size:
+
+| size of the take | harmful takes | live drain rule | swept_to_unit | sweep_collector | either candidate |
+|---|---|---|---|---|---|
+| under 10 cents | 11 | 0 | 10 | 5 | 10 |
+| 10 cents to 1 dollar | 69 | 0 | 62 | 37 | 69 |
+| 1 to 10 dollars | 22 | 0 | 16 | 15 | 22 |
+| 10 to 50 dollars | 23 | 0 | 14 | 7 | 16 |
+| 50 to 250 dollars | 10 | 0 | 10 | 3 | 10 |
+| 250 dollars and more | 39 | 25 | 16 | 2 | 17 |
+
+Below 250 USD the drain rule sees none of the 135 harmful takes, as its definition says; the two candidates together see 127. `swept_to_unit` found 59 of the 60 single sweeps and `sweep_collector` all 8 campaigns.
+
+False alarms: `swept_to_unit` rang on 7 ordinary payments (the last payment of a just-in-time wallet at a seller nobody else used) and on the 41 payments of the six own cash-outs. `sweep_collector` rang on the six own cash-outs and on nothing else. Fees, bridge exits and sellers whose buyers stopped stayed silent under both.
+
+**What the candidates cannot do.**
+
+- An operator that moves its own wallets' balances to one address has exactly the collector's shape. The label knows the difference; the chain does not. Both candidates are shapes for a person to read, never a verdict.
+- Cost to evade `swept_to_unit`: leave two units behind. It finds careless and automated sweeps.
+- Cost to evade `sweep_collector`: a fresh receiving address for every four wallets.
+- Both need seven days of silence after the take, so they speak a week late.
+- Inside a band the amounts are uniform, sellers have no price lists, and the run's wallets are somewhat richer than the live ones. The report's Sizes table shows by how much.
+
+**What this repository does not model.** The weekly run on our server imports the detector functions the live ledger runs, so the first table of every report is the live code. Two things that came to the live ledger in November are not here: the reading of a payment's own transaction, which tells a wallet's own move from a payment to someone else, and the out-of-character score. Both need chain data that a synthetic run does not have.
+
 ## Differences from AMLSim worth knowing
 
 - No Java simulator and no `networkx` 1.11; one Node process, a few seconds for thousands of agents.
