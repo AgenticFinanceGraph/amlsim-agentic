@@ -1,0 +1,3630 @@
+{
+  "run": {
+    "random_seed": 20261202,
+    "simulation_name": "afg-2k-micro",
+    "total_steps": 1440,
+    "step_minutes": 60,
+    "base_date": "2026-10-03T00:00:00Z"
+  },
+  "generated_at": "2026-12-02T14:21:43.975Z",
+  "validated_at": "2026-12-02T14:22:31.732Z",
+  "as_of": "2026-12-02T00:00:00.000Z",
+  "detector_code": "examples/afg-detectors",
+  "drain_lookback": "detector default",
+  "counts": {
+    "agents": 2659,
+    "transfers": 76015,
+    "patterns": 209,
+    "probes": 2063,
+    "counted_spending_usd": 236166.63,
+    "routing_usd": 40637.26
+  },
+  "detector_ms": 523,
+  "rules": {
+    "DRAIN_MULT": 5,
+    "DRAIN_MIN_USD": 250,
+    "DRAIN_MIN_HISTORY": 3,
+    "DRAIN_LOOKBACK": "30 days",
+    "RETRY_MIN": 50,
+    "RETRY_WINDOW": "10 minutes",
+    "SYBIL_MIN_PER_HOUR": 25,
+    "STREAK_MIN": 5
+  },
+  "detectors": {
+    "drain_pattern": {
+      "expected": 25,
+      "hit": 25,
+      "miss": 0,
+      "false_alarm": 8,
+      "unexpected_catch": 0,
+      "precision": 0.758,
+      "recall": 1,
+      "detections": 33,
+      "false_alarms_by_shape": {
+        "purchase": 8
+      },
+      "unexpected_catches_by_shape": {},
+      "detail": {
+        "hit": [
+          {
+            "instance": "drain_00089",
+            "actor": "act_8453_401139",
+            "tx": "0xcfb0d529649ebb757b33adf04384ce9d9f8d3ebd4b5434884ba50f6bd20fa4cf",
+            "usd": 352.14,
+            "previous_largest_usd": 0.1,
+            "prior_payments": 42,
+            "typology": "drain"
+          },
+          {
+            "instance": "drain_00094",
+            "actor": "act_8453_401756",
+            "tx": "0x01b06898fde215cd0d78ae2e7d7296b01e5cebbd51f27874adac904edddc2941",
+            "usd": 383.79,
+            "previous_largest_usd": 7.33,
+            "prior_payments": 5,
+            "typology": "drain"
+          },
+          {
+            "instance": "drain_00096",
+            "actor": "act_8453_400104",
+            "tx": "0x321a9773ce14a29a2009dce9d6d82fd6bd258fddd938c0de372542d7009bd374",
+            "usd": 331.74,
+            "previous_largest_usd": 0.09,
+            "prior_payments": 11,
+            "typology": "drain"
+          },
+          {
+            "instance": "drain_00113",
+            "actor": "act_8453_400291",
+            "tx": "0xfb83ccf4dbbd963d811f32a3227311000048feb666b8ab30e69d1d7016b773fd",
+            "usd": 345.41,
+            "previous_largest_usd": 8.69,
+            "prior_payments": 56,
+            "typology": "drain"
+          },
+          {
+            "instance": "drain_00107",
+            "actor": "act_8453_400204",
+            "tx": "0x7918072edfa905f9920fa3161bd619ee342cb8ee9ec9e0a1d9e6b04ff5f19806",
+            "usd": 358.61,
+            "previous_largest_usd": 0.1,
+            "prior_payments": 40,
+            "typology": "drain"
+          },
+          {
+            "instance": "drain_00105",
+            "actor": "act_8453_401900",
+            "tx": "0xe92160d698b4a61f1624285ad709884751deb6ea756f053f338b4d4a68c971de",
+            "usd": 320.78,
+            "previous_largest_usd": 0.98,
+            "prior_payments": 27,
+            "typology": "drain"
+          },
+          {
+            "instance": "drain_00112",
+            "actor": "act_8453_401622",
+            "tx": "0x65c51c3d1eef413beed31be3d37a4602180135c9c7df787beb690690d08fc02f",
+            "usd": 424.84,
+            "previous_largest_usd": 0.1,
+            "prior_payments": 17,
+            "typology": "drain"
+          },
+          {
+            "instance": "drain_00111",
+            "actor": "act_8453_400089",
+            "tx": "0x24893afee7abb017c02a3273e1e31620db8da0b403dd59673be1258684062b5f",
+            "usd": 321.92,
+            "previous_largest_usd": 0.09,
+            "prior_payments": 6,
+            "typology": "drain"
+          },
+          {
+            "instance": "drain_00090",
+            "actor": "act_8453_401347",
+            "tx": "0x1d15c69fa4cca1a75c1ab4935dbbf02b68035356643af50a0d416caa1efe45f5",
+            "usd": 468.24,
+            "previous_largest_usd": 0.1,
+            "prior_payments": 50,
+            "typology": "drain"
+          },
+          {
+            "instance": "drain_00100",
+            "actor": "act_8453_401981",
+            "tx": "0x44d9a91b2030833e5efb2f8f42d48d31a79f55db021b05ae33488273c1c68dab",
+            "usd": 414.11,
+            "previous_largest_usd": 0.1,
+            "prior_payments": 32,
+            "typology": "drain"
+          },
+          {
+            "instance": "drain_00103",
+            "actor": "act_8453_400493",
+            "tx": "0xfa475bd666c63fb904eb147608f0ac4ecffd032a2722029707689599623881d6",
+            "usd": 290.44,
+            "previous_largest_usd": 0.1,
+            "prior_payments": 26,
+            "typology": "drain"
+          },
+          {
+            "instance": "drain_00104",
+            "actor": "act_8453_400977",
+            "tx": "0x3e0a26598799551acc8953e07addc7e8cdb5e85796d272716052078e69292498",
+            "usd": 288.98,
+            "previous_largest_usd": 0.09,
+            "prior_payments": 7,
+            "typology": "drain"
+          },
+          {
+            "instance": "drain_00091",
+            "actor": "act_8453_400668",
+            "tx": "0x5393506882086d0aab959bbd968370c77c1f3d7160e768131792ef39885452b9",
+            "usd": 322.35,
+            "previous_largest_usd": 0.1,
+            "prior_payments": 51,
+            "typology": "drain"
+          },
+          {
+            "instance": "drain_00106",
+            "actor": "act_8453_400299",
+            "tx": "0xdf22fba530948f7e7853da8f71ec5d16460ad3e3cf8e19761daffe9a1b1e78dc",
+            "usd": 389.05,
+            "previous_largest_usd": 0.1,
+            "prior_payments": 7,
+            "typology": "drain"
+          },
+          {
+            "instance": "drain_00099",
+            "actor": "act_8453_401586",
+            "tx": "0x22079f09bd63721b4bb915467408b02a494f525d6da55c4cbf46cb5e66daac23",
+            "usd": 295.74,
+            "previous_largest_usd": 0.1,
+            "prior_payments": 31,
+            "typology": "drain"
+          },
+          {
+            "instance": "drain_00101",
+            "actor": "act_8453_400918",
+            "tx": "0xdd4c20e1f71d08b8ca38b999102fa588b90dcba38945534d413dab20d7f23487",
+            "usd": 434.63,
+            "previous_largest_usd": 0.01,
+            "prior_payments": 43,
+            "typology": "drain"
+          },
+          {
+            "instance": "drain_00109",
+            "actor": "act_8453_400377",
+            "tx": "0xfe784c1ecf93c8818ddf545ff4677719d99ae0b09ef58d0015a47a292e06e7fb",
+            "usd": 428.64,
+            "previous_largest_usd": 0.01,
+            "prior_payments": 56,
+            "typology": "drain"
+          },
+          {
+            "instance": "drain_00095",
+            "actor": "act_8453_401988",
+            "tx": "0xc6420eb9b4b6435afd39a5c3dd497f86721e4417c471a3bfa89887290fb7936d",
+            "usd": 358.91,
+            "previous_largest_usd": 0.09,
+            "prior_payments": 8,
+            "typology": "drain"
+          },
+          {
+            "instance": "drain_00102",
+            "actor": "act_8453_401429",
+            "tx": "0xcdf9fc6b34ffebbb1784862129cdac143e2bf3f01b823fa8976ee78858225e85",
+            "usd": 1757.89,
+            "previous_largest_usd": 229.77,
+            "prior_payments": 45,
+            "typology": "drain"
+          },
+          {
+            "instance": "drain_00108",
+            "actor": "act_8453_400021",
+            "tx": "0x3a4efc67ddb24f510ede72d27be68b2c12436a1210ffb3a7977c71906d86a590",
+            "usd": 420.81,
+            "previous_largest_usd": 0.1,
+            "prior_payments": 59,
+            "typology": "drain"
+          },
+          {
+            "instance": "drain_00098",
+            "actor": "act_8453_401682",
+            "tx": "0xa34dce4bd408f59abe0317916d2eb588dd632beeab68c2c0311be8eb7aece91b",
+            "usd": 515.91,
+            "previous_largest_usd": 0.99,
+            "prior_payments": 28,
+            "typology": "drain"
+          },
+          {
+            "instance": "drain_00092",
+            "actor": "act_8453_400878",
+            "tx": "0x902af1cea9874359b8e9eb47bc01cb6dd93d4cb1d03ac87664a7d6adc40ec820",
+            "usd": 493.12,
+            "previous_largest_usd": 0.09,
+            "prior_payments": 18,
+            "typology": "drain"
+          },
+          {
+            "instance": "drain_00110",
+            "actor": "act_8453_401440",
+            "tx": "0xa3411baf8f8a499819c2a771b21de49336f7a94ae258e3b997e3f11b2d4e62a8",
+            "usd": 359.75,
+            "previous_largest_usd": 0.1,
+            "prior_payments": 93,
+            "typology": "drain"
+          },
+          {
+            "instance": "drain_00097",
+            "actor": "act_8453_401936",
+            "tx": "0x018bda0d0bc14f8ca97b7790b2cd64f86c0b831f6afc83a5bf343df48585b699",
+            "usd": 475.66,
+            "previous_largest_usd": 9.59,
+            "prior_payments": 41,
+            "typology": "drain"
+          },
+          {
+            "instance": "drain_00093",
+            "actor": "act_8453_401385",
+            "tx": "0xca14fc87d0bac5a7e29290feb36963a36303ea1b8ef57b6242d81b5a1bb31de6",
+            "usd": 446.72,
+            "previous_largest_usd": 0.1,
+            "prior_payments": 29,
+            "typology": "drain"
+          }
+        ],
+        "miss": [],
+        "false_alarm": [
+          {
+            "instance": null,
+            "typology": "purchase",
+            "actor": "act_8453_400176",
+            "tx": "0xe917f5384e33060dd602bce58aacdf8accffb4b90e6ef1434e421b3ee7c5680d",
+            "usd": 850,
+            "previous_largest_usd": 147.18,
+            "prior_payments": 14
+          },
+          {
+            "instance": null,
+            "typology": "purchase",
+            "actor": "act_8453_400392",
+            "tx": "0x623100c9f29476a1aa70fb07319da7339d4347804a898c03bc72efc01f89458b",
+            "usd": 330,
+            "previous_largest_usd": 48.12,
+            "prior_payments": 3
+          },
+          {
+            "instance": null,
+            "typology": "purchase",
+            "actor": "act_8453_400556",
+            "tx": "0x21e0c6ecbc30d491ce52b0b32f10c7b249dc0a31e4d49bae8e66049b867888ea",
+            "usd": 410,
+            "previous_largest_usd": 22.23,
+            "prior_payments": 70
+          },
+          {
+            "instance": null,
+            "typology": "purchase",
+            "actor": "act_8453_400824",
+            "tx": "0xdae4cc83aad15929ac1ed7e79abf642262274b218a2ca41666d160c23a125afe",
+            "usd": 750,
+            "previous_largest_usd": 38.67,
+            "prior_payments": 33
+          },
+          {
+            "instance": null,
+            "typology": "purchase",
+            "actor": "act_8453_400792",
+            "tx": "0x7c939b9cef741b5aaadf72e75ea0a33d013824b98f08020542d635079487611a",
+            "usd": 650,
+            "previous_largest_usd": 93.85,
+            "prior_payments": 13
+          },
+          {
+            "instance": null,
+            "typology": "purchase",
+            "actor": "act_8453_400372",
+            "tx": "0x47b0080ca986a9715964846d8270f1429a4ee7744fb9502cdd9417ba3b35fbf1",
+            "usd": 610,
+            "previous_largest_usd": 1,
+            "prior_payments": 32
+          },
+          {
+            "instance": null,
+            "typology": "purchase",
+            "actor": "act_8453_400183",
+            "tx": "0x33e011eab076a0e47c41bcbca13fe68e2171fdb2c344b2da68b002ad0b5eb6d4",
+            "usd": 650,
+            "previous_largest_usd": 123.28,
+            "prior_payments": 7
+          },
+          {
+            "instance": null,
+            "typology": "purchase",
+            "actor": "act_8453_400432",
+            "tx": "0xeb0bbaa9a74993be44b04864cbfc415856ddcadae946b6c1a4451b11113b7f12",
+            "usd": 470,
+            "previous_largest_usd": 46.38,
+            "prior_payments": 7
+          }
+        ],
+        "unexpected_catch": []
+      }
+    },
+    "retry_storm": {
+      "expected": 15,
+      "hit": 15,
+      "miss": 0,
+      "false_alarm": 0,
+      "unexpected_catch": 0,
+      "precision": 1,
+      "recall": 1,
+      "detections": 15,
+      "false_alarms_by_shape": {},
+      "unexpected_catches_by_shape": {},
+      "detail": {
+        "hit": [
+          {
+            "instance": "retry_storm_00155",
+            "actor": "act_8453_400970",
+            "counterparty": "eip155:8453:0xc589536f9e140bc85b05016da08dee091acf5590",
+            "payments": 119,
+            "hour": "2026-10-16T03",
+            "typology": "retry_storm"
+          },
+          {
+            "instance": "retry_storm_00161",
+            "actor": "act_8453_401977",
+            "counterparty": "eip155:8453:0xa3b81db98205a35cbaa4608b85ad0983714ac794",
+            "payments": 118,
+            "hour": "2026-11-12T03",
+            "typology": "retry_storm"
+          },
+          {
+            "instance": "retry_storm_00150",
+            "actor": "act_8453_400863",
+            "counterparty": "eip155:8453:0x63ac1eb0dd4ff9b560e492501cc7bffce5102cc9",
+            "payments": 96,
+            "hour": "2026-11-22T14",
+            "typology": "retry_storm"
+          },
+          {
+            "instance": "retry_storm_00159",
+            "actor": "act_8453_401383",
+            "counterparty": "eip155:8453:0xde83b7515b024bc3d58f44c9f25b31d58ba6911a",
+            "payments": 94,
+            "hour": "2026-10-26T15",
+            "typology": "retry_storm"
+          },
+          {
+            "instance": "retry_storm_00151",
+            "actor": "act_8453_401722",
+            "counterparty": "eip155:8453:0xb122f87b0baf12cfe542b5fdb9805f21ab3ab822",
+            "payments": 94,
+            "hour": "2026-11-23T14",
+            "typology": "retry_storm"
+          },
+          {
+            "instance": "retry_storm_00160",
+            "actor": "act_8453_401341",
+            "counterparty": "eip155:8453:0xdea6544273640caf9bafed6543c3678683750f5f",
+            "payments": 84,
+            "hour": "2026-11-07T21",
+            "typology": "retry_storm"
+          },
+          {
+            "instance": "retry_storm_00154",
+            "actor": "act_8453_400680",
+            "counterparty": "eip155:8453:0x47af0bb33e16293c28e3e76b492403839aaf2d23",
+            "payments": 82,
+            "hour": "2026-11-23T21",
+            "typology": "retry_storm"
+          },
+          {
+            "instance": "retry_storm_00162",
+            "actor": "act_8453_401744",
+            "counterparty": "eip155:8453:0xd89a73a73d89e53fe6c42da47218493652bcc352",
+            "payments": 80,
+            "hour": "2026-11-29T06",
+            "typology": "retry_storm"
+          },
+          {
+            "instance": "retry_storm_00149",
+            "actor": "act_8453_401382",
+            "counterparty": "eip155:8453:0xd8547b1bb8b183fddead7fbc2dc1881c10fc6efe",
+            "payments": 77,
+            "hour": "2026-11-22T20",
+            "typology": "retry_storm"
+          },
+          {
+            "instance": "retry_storm_00156",
+            "actor": "act_8453_401886",
+            "counterparty": "eip155:8453:0xd2525de2358b176541da37906ecc45ab9f00f2b1",
+            "payments": 77,
+            "hour": "2026-11-20T08",
+            "typology": "retry_storm"
+          },
+          {
+            "instance": "retry_storm_00163",
+            "actor": "act_8453_401535",
+            "counterparty": "eip155:8453:0xd21a3d0efc8f442c7496771da79b7b5d85b54a0e",
+            "payments": 73,
+            "hour": "2026-11-04T19",
+            "typology": "retry_storm"
+          },
+          {
+            "instance": "retry_storm_00157",
+            "actor": "act_8453_401917",
+            "counterparty": "eip155:8453:0x83e916046997328e7c0fd84857ae282f1f38bbae",
+            "payments": 70,
+            "hour": "2026-11-02T02",
+            "typology": "retry_storm"
+          },
+          {
+            "instance": "retry_storm_00153",
+            "actor": "act_8453_400805",
+            "counterparty": "eip155:8453:0x438c18650523d5e801332347ebd6d1ee12a7ee14",
+            "payments": 65,
+            "hour": "2026-11-13T09",
+            "typology": "retry_storm"
+          },
+          {
+            "instance": "retry_storm_00152",
+            "actor": "act_8453_401723",
+            "counterparty": "eip155:8453:0x69f3ba6dbef1c1d02fff42f6f21b4e6b543a5ccf",
+            "payments": 61,
+            "hour": "2026-11-22T21",
+            "typology": "retry_storm"
+          },
+          {
+            "instance": "retry_storm_00158",
+            "actor": "act_8453_400754",
+            "counterparty": "eip155:8453:0xd6fbc1be7b0ce90b0259ef8994fedb0d820830f8",
+            "payments": 53,
+            "hour": "2026-11-17T15",
+            "typology": "retry_storm"
+          }
+        ],
+        "miss": [],
+        "false_alarm": [],
+        "unexpected_catch": []
+      }
+    },
+    "mint_burst": {
+      "expected": 6,
+      "hit": 6,
+      "miss": 0,
+      "false_alarm": 0,
+      "unexpected_catch": 0,
+      "precision": 1,
+      "recall": 1,
+      "detections": 6,
+      "false_alarms_by_shape": {},
+      "unexpected_catches_by_shape": {},
+      "detail": {
+        "hit": [
+          {
+            "instance": "mint_burst_00173",
+            "minter": "0x77bf9743612fc4d49e092880a0c37db810829078",
+            "hour": "2026-10-11T20",
+            "registrations": 198
+          },
+          {
+            "instance": "mint_burst_00176",
+            "minter": "0x5fcc7d894c65b6e81afc3f867e00d3329e7c51b9",
+            "hour": "2026-11-11T22",
+            "registrations": 156
+          },
+          {
+            "instance": "mint_burst_00175",
+            "minter": "0xabddd0cf01a6466054d33771f0a1c308bda26ee4",
+            "hour": "2026-10-26T14",
+            "registrations": 148
+          },
+          {
+            "instance": "mint_burst_00174",
+            "minter": "0xe766237b0fb2707e4e490bcc8fcdb122f48a69ea",
+            "hour": "2026-11-17T05",
+            "registrations": 66
+          },
+          {
+            "instance": "mint_burst_00177",
+            "minter": "0x78251608ee564312efba69fa0c3823eb72d78578",
+            "hour": "2026-11-01T14",
+            "registrations": 44
+          },
+          {
+            "instance": "mint_burst_00172",
+            "minter": "0x5986d4ea24d34de64371a01ba61d4dceae85b00b",
+            "hour": "2026-10-16T03",
+            "registrations": 27
+          }
+        ],
+        "miss": [],
+        "false_alarm": [],
+        "unexpected_catch": []
+      }
+    },
+    "uri_timeout_streak": {
+      "expected": 12,
+      "hit": 12,
+      "miss": 0,
+      "false_alarm": 0,
+      "unexpected_catch": 0,
+      "precision": 1,
+      "recall": 1,
+      "detections": 12,
+      "false_alarms_by_shape": {},
+      "unexpected_catches_by_shape": {},
+      "detail": {
+        "hit": [
+          {
+            "instance": "uri_timeout_streak_00189",
+            "actor": "act_8453_401306",
+            "failed_probes": 13
+          },
+          {
+            "instance": "uri_timeout_streak_00179",
+            "actor": "act_8453_401238",
+            "failed_probes": 13
+          },
+          {
+            "instance": "uri_timeout_streak_00188",
+            "actor": "act_8453_401140",
+            "failed_probes": 12
+          },
+          {
+            "instance": "uri_timeout_streak_00185",
+            "actor": "act_8453_401414",
+            "failed_probes": 11
+          },
+          {
+            "instance": "uri_timeout_streak_00182",
+            "actor": "act_8453_400684",
+            "failed_probes": 10
+          },
+          {
+            "instance": "uri_timeout_streak_00187",
+            "actor": "act_8453_400005",
+            "failed_probes": 9
+          },
+          {
+            "instance": "uri_timeout_streak_00178",
+            "actor": "act_8453_400080",
+            "failed_probes": 7
+          },
+          {
+            "instance": "uri_timeout_streak_00180",
+            "actor": "act_8453_401844",
+            "failed_probes": 7
+          },
+          {
+            "instance": "uri_timeout_streak_00186",
+            "actor": "act_8453_400731",
+            "failed_probes": 7
+          },
+          {
+            "instance": "uri_timeout_streak_00181",
+            "actor": "act_8453_400029",
+            "failed_probes": 6
+          },
+          {
+            "instance": "uri_timeout_streak_00184",
+            "actor": "act_8453_401938",
+            "failed_probes": 6
+          },
+          {
+            "instance": "uri_timeout_streak_00183",
+            "actor": "act_8453_401371",
+            "failed_probes": 5
+          }
+        ],
+        "miss": [],
+        "false_alarm": [],
+        "unexpected_catch": []
+      }
+    }
+  },
+  "candidates": {
+    "retry_storm_sliding_10min": {
+      "kind": "retry_storm",
+      "expected": 15,
+      "hit": 15,
+      "miss": 0,
+      "false_alarm": 0,
+      "unexpected_catch": 8,
+      "precision": 1,
+      "recall": 1,
+      "detections": 23,
+      "unexpected_catches_by_shape": {
+        "retry_storm_straddle": 8
+      },
+      "false_alarms_by_shape": {},
+      "detail": {
+        "hit": [
+          {
+            "instance": "retry_storm_00155",
+            "actor": "act_8453_400970",
+            "counterparty": "eip155:8453:0xc589536f9e140bc85b05016da08dee091acf5590",
+            "payments": 119,
+            "typology": "retry_storm"
+          },
+          {
+            "instance": "retry_storm_00161",
+            "actor": "act_8453_401977",
+            "counterparty": "eip155:8453:0xa3b81db98205a35cbaa4608b85ad0983714ac794",
+            "payments": 118,
+            "typology": "retry_storm"
+          },
+          {
+            "instance": "retry_storm_00150",
+            "actor": "act_8453_400863",
+            "counterparty": "eip155:8453:0x63ac1eb0dd4ff9b560e492501cc7bffce5102cc9",
+            "payments": 96,
+            "typology": "retry_storm"
+          },
+          {
+            "instance": "retry_storm_00151",
+            "actor": "act_8453_401722",
+            "counterparty": "eip155:8453:0xb122f87b0baf12cfe542b5fdb9805f21ab3ab822",
+            "payments": 94,
+            "typology": "retry_storm"
+          },
+          {
+            "instance": "retry_storm_00159",
+            "actor": "act_8453_401383",
+            "counterparty": "eip155:8453:0xde83b7515b024bc3d58f44c9f25b31d58ba6911a",
+            "payments": 94,
+            "typology": "retry_storm"
+          },
+          {
+            "instance": "retry_storm_00160",
+            "actor": "act_8453_401341",
+            "counterparty": "eip155:8453:0xdea6544273640caf9bafed6543c3678683750f5f",
+            "payments": 84,
+            "typology": "retry_storm"
+          },
+          {
+            "instance": "retry_storm_00154",
+            "actor": "act_8453_400680",
+            "counterparty": "eip155:8453:0x47af0bb33e16293c28e3e76b492403839aaf2d23",
+            "payments": 82,
+            "typology": "retry_storm"
+          },
+          {
+            "instance": "retry_storm_00162",
+            "actor": "act_8453_401744",
+            "counterparty": "eip155:8453:0xd89a73a73d89e53fe6c42da47218493652bcc352",
+            "payments": 80,
+            "typology": "retry_storm"
+          },
+          {
+            "instance": "retry_storm_00156",
+            "actor": "act_8453_401886",
+            "counterparty": "eip155:8453:0xd2525de2358b176541da37906ecc45ab9f00f2b1",
+            "payments": 77,
+            "typology": "retry_storm"
+          },
+          {
+            "instance": "retry_storm_00149",
+            "actor": "act_8453_401382",
+            "counterparty": "eip155:8453:0xd8547b1bb8b183fddead7fbc2dc1881c10fc6efe",
+            "payments": 77,
+            "typology": "retry_storm"
+          },
+          {
+            "instance": "retry_storm_00163",
+            "actor": "act_8453_401535",
+            "counterparty": "eip155:8453:0xd21a3d0efc8f442c7496771da79b7b5d85b54a0e",
+            "payments": 73,
+            "typology": "retry_storm"
+          },
+          {
+            "instance": "retry_storm_00157",
+            "actor": "act_8453_401917",
+            "counterparty": "eip155:8453:0x83e916046997328e7c0fd84857ae282f1f38bbae",
+            "payments": 70,
+            "typology": "retry_storm"
+          },
+          {
+            "instance": "retry_storm_00153",
+            "actor": "act_8453_400805",
+            "counterparty": "eip155:8453:0x438c18650523d5e801332347ebd6d1ee12a7ee14",
+            "payments": 65,
+            "typology": "retry_storm"
+          },
+          {
+            "instance": "retry_storm_00152",
+            "actor": "act_8453_401723",
+            "counterparty": "eip155:8453:0x69f3ba6dbef1c1d02fff42f6f21b4e6b543a5ccf",
+            "payments": 61,
+            "typology": "retry_storm"
+          },
+          {
+            "instance": "retry_storm_00158",
+            "actor": "act_8453_400754",
+            "counterparty": "eip155:8453:0xd6fbc1be7b0ce90b0259ef8994fedb0d820830f8",
+            "payments": 53,
+            "typology": "retry_storm"
+          }
+        ],
+        "miss": [],
+        "false_alarm": [],
+        "unexpected_catch": [
+          {
+            "instance": "retry_storm_straddle_00164",
+            "typology": "retry_storm_straddle",
+            "actor": "act_8453_401779",
+            "counterparty": "eip155:8453:0xb9c01fc4e9487aa979e9bd46f5666d557bc712f5",
+            "payments": 69
+          },
+          {
+            "instance": "retry_storm_straddle_00165",
+            "typology": "retry_storm_straddle",
+            "actor": "act_8453_400518",
+            "counterparty": "eip155:8453:0x1a4267cf99f865ebcda1fc55dc00a7dbda5bfd4e",
+            "payments": 69
+          },
+          {
+            "instance": "retry_storm_straddle_00170",
+            "typology": "retry_storm_straddle",
+            "actor": "act_8453_400820",
+            "counterparty": "eip155:8453:0x3f50f11cc94e897519b46c3d21390b894f5254b6",
+            "payments": 68
+          },
+          {
+            "instance": "retry_storm_straddle_00168",
+            "typology": "retry_storm_straddle",
+            "actor": "act_8453_400739",
+            "counterparty": "eip155:8453:0xc8316d67ed41cc81383105b1121114606794650a",
+            "payments": 68
+          },
+          {
+            "instance": "retry_storm_straddle_00171",
+            "typology": "retry_storm_straddle",
+            "actor": "act_8453_401056",
+            "counterparty": "eip155:8453:0xa1df246413332a071c39cbd44a8620f6165660f8",
+            "payments": 64
+          },
+          {
+            "instance": "retry_storm_straddle_00167",
+            "typology": "retry_storm_straddle",
+            "actor": "act_8453_401805",
+            "counterparty": "eip155:8453:0x731ed051835dc0d229cec18bcf95fa99dbca6270",
+            "payments": 57
+          },
+          {
+            "instance": "retry_storm_straddle_00169",
+            "typology": "retry_storm_straddle",
+            "actor": "act_8453_400164",
+            "counterparty": "eip155:8453:0x38fa711b53463c5b0f1c41c831784e6776d286ed",
+            "payments": 54
+          },
+          {
+            "instance": "retry_storm_straddle_00166",
+            "typology": "retry_storm_straddle",
+            "actor": "act_8453_400689",
+            "counterparty": "eip155:8453:0x71a937e2ffa5449d2460589beb8bf0801f1042e2",
+            "payments": 54
+          }
+        ]
+      }
+    },
+    "mint_burst_sliding_60min": {
+      "kind": "mint_burst",
+      "expected": 6,
+      "hit": 6,
+      "miss": 0,
+      "false_alarm": 0,
+      "unexpected_catch": 0,
+      "precision": 1,
+      "recall": 1,
+      "detections": 6,
+      "unexpected_catches_by_shape": {},
+      "false_alarms_by_shape": {},
+      "detail": {
+        "hit": [
+          {
+            "instance": "mint_burst_00173",
+            "minter": "0x77bf9743612fc4d49e092880a0c37db810829078",
+            "registrations": 198
+          },
+          {
+            "instance": "mint_burst_00176",
+            "minter": "0x5fcc7d894c65b6e81afc3f867e00d3329e7c51b9",
+            "registrations": 156
+          },
+          {
+            "instance": "mint_burst_00175",
+            "minter": "0xabddd0cf01a6466054d33771f0a1c308bda26ee4",
+            "registrations": 148
+          },
+          {
+            "instance": "mint_burst_00174",
+            "minter": "0xe766237b0fb2707e4e490bcc8fcdb122f48a69ea",
+            "registrations": 66
+          },
+          {
+            "instance": "mint_burst_00177",
+            "minter": "0x78251608ee564312efba69fa0c3823eb72d78578",
+            "registrations": 44
+          },
+          {
+            "instance": "mint_burst_00172",
+            "minter": "0x5986d4ea24d34de64371a01ba61d4dceae85b00b",
+            "registrations": 27
+          }
+        ],
+        "miss": [],
+        "false_alarm": [],
+        "unexpected_catch": []
+      }
+    },
+    "retry_storm_island_10min": {
+      "kind": "retry_storm",
+      "expected": 15,
+      "hit": 15,
+      "miss": 0,
+      "false_alarm": 0,
+      "unexpected_catch": 8,
+      "precision": 1,
+      "recall": 1,
+      "detections": 23,
+      "unexpected_catches_by_shape": {
+        "retry_storm_straddle": 8
+      },
+      "false_alarms_by_shape": {},
+      "detail": {
+        "hit": [
+          {
+            "instance": "retry_storm_00155",
+            "actor": "act_8453_400970",
+            "counterparty": "eip155:8453:0xc589536f9e140bc85b05016da08dee091acf5590",
+            "payments": 119,
+            "typology": "retry_storm"
+          },
+          {
+            "instance": "retry_storm_00161",
+            "actor": "act_8453_401977",
+            "counterparty": "eip155:8453:0xa3b81db98205a35cbaa4608b85ad0983714ac794",
+            "payments": 118,
+            "typology": "retry_storm"
+          },
+          {
+            "instance": "retry_storm_00150",
+            "actor": "act_8453_400863",
+            "counterparty": "eip155:8453:0x63ac1eb0dd4ff9b560e492501cc7bffce5102cc9",
+            "payments": 96,
+            "typology": "retry_storm"
+          },
+          {
+            "instance": "retry_storm_00151",
+            "actor": "act_8453_401722",
+            "counterparty": "eip155:8453:0xb122f87b0baf12cfe542b5fdb9805f21ab3ab822",
+            "payments": 94,
+            "typology": "retry_storm"
+          },
+          {
+            "instance": "retry_storm_00159",
+            "actor": "act_8453_401383",
+            "counterparty": "eip155:8453:0xde83b7515b024bc3d58f44c9f25b31d58ba6911a",
+            "payments": 94,
+            "typology": "retry_storm"
+          },
+          {
+            "instance": "retry_storm_00160",
+            "actor": "act_8453_401341",
+            "counterparty": "eip155:8453:0xdea6544273640caf9bafed6543c3678683750f5f",
+            "payments": 84,
+            "typology": "retry_storm"
+          },
+          {
+            "instance": "retry_storm_00154",
+            "actor": "act_8453_400680",
+            "counterparty": "eip155:8453:0x47af0bb33e16293c28e3e76b492403839aaf2d23",
+            "payments": 82,
+            "typology": "retry_storm"
+          },
+          {
+            "instance": "retry_storm_00162",
+            "actor": "act_8453_401744",
+            "counterparty": "eip155:8453:0xd89a73a73d89e53fe6c42da47218493652bcc352",
+            "payments": 80,
+            "typology": "retry_storm"
+          },
+          {
+            "instance": "retry_storm_00156",
+            "actor": "act_8453_401886",
+            "counterparty": "eip155:8453:0xd2525de2358b176541da37906ecc45ab9f00f2b1",
+            "payments": 77,
+            "typology": "retry_storm"
+          },
+          {
+            "instance": "retry_storm_00149",
+            "actor": "act_8453_401382",
+            "counterparty": "eip155:8453:0xd8547b1bb8b183fddead7fbc2dc1881c10fc6efe",
+            "payments": 77,
+            "typology": "retry_storm"
+          },
+          {
+            "instance": "retry_storm_00163",
+            "actor": "act_8453_401535",
+            "counterparty": "eip155:8453:0xd21a3d0efc8f442c7496771da79b7b5d85b54a0e",
+            "payments": 73,
+            "typology": "retry_storm"
+          },
+          {
+            "instance": "retry_storm_00157",
+            "actor": "act_8453_401917",
+            "counterparty": "eip155:8453:0x83e916046997328e7c0fd84857ae282f1f38bbae",
+            "payments": 70,
+            "typology": "retry_storm"
+          },
+          {
+            "instance": "retry_storm_00153",
+            "actor": "act_8453_400805",
+            "counterparty": "eip155:8453:0x438c18650523d5e801332347ebd6d1ee12a7ee14",
+            "payments": 65,
+            "typology": "retry_storm"
+          },
+          {
+            "instance": "retry_storm_00152",
+            "actor": "act_8453_401723",
+            "counterparty": "eip155:8453:0x69f3ba6dbef1c1d02fff42f6f21b4e6b543a5ccf",
+            "payments": 61,
+            "typology": "retry_storm"
+          },
+          {
+            "instance": "retry_storm_00158",
+            "actor": "act_8453_400754",
+            "counterparty": "eip155:8453:0xd6fbc1be7b0ce90b0259ef8994fedb0d820830f8",
+            "payments": 53,
+            "typology": "retry_storm"
+          }
+        ],
+        "miss": [],
+        "false_alarm": [],
+        "unexpected_catch": [
+          {
+            "instance": "retry_storm_straddle_00164",
+            "typology": "retry_storm_straddle",
+            "actor": "act_8453_401779",
+            "counterparty": "eip155:8453:0xb9c01fc4e9487aa979e9bd46f5666d557bc712f5",
+            "payments": 69
+          },
+          {
+            "instance": "retry_storm_straddle_00165",
+            "typology": "retry_storm_straddle",
+            "actor": "act_8453_400518",
+            "counterparty": "eip155:8453:0x1a4267cf99f865ebcda1fc55dc00a7dbda5bfd4e",
+            "payments": 69
+          },
+          {
+            "instance": "retry_storm_straddle_00170",
+            "typology": "retry_storm_straddle",
+            "actor": "act_8453_400820",
+            "counterparty": "eip155:8453:0x3f50f11cc94e897519b46c3d21390b894f5254b6",
+            "payments": 68
+          },
+          {
+            "instance": "retry_storm_straddle_00168",
+            "typology": "retry_storm_straddle",
+            "actor": "act_8453_400739",
+            "counterparty": "eip155:8453:0xc8316d67ed41cc81383105b1121114606794650a",
+            "payments": 68
+          },
+          {
+            "instance": "retry_storm_straddle_00171",
+            "typology": "retry_storm_straddle",
+            "actor": "act_8453_401056",
+            "counterparty": "eip155:8453:0xa1df246413332a071c39cbd44a8620f6165660f8",
+            "payments": 64
+          },
+          {
+            "instance": "retry_storm_straddle_00167",
+            "typology": "retry_storm_straddle",
+            "actor": "act_8453_401805",
+            "counterparty": "eip155:8453:0x731ed051835dc0d229cec18bcf95fa99dbca6270",
+            "payments": 57
+          },
+          {
+            "instance": "retry_storm_straddle_00166",
+            "typology": "retry_storm_straddle",
+            "actor": "act_8453_400689",
+            "counterparty": "eip155:8453:0x71a937e2ffa5449d2460589beb8bf0801f1042e2",
+            "payments": 54
+          },
+          {
+            "instance": "retry_storm_straddle_00169",
+            "typology": "retry_storm_straddle",
+            "actor": "act_8453_400164",
+            "counterparty": "eip155:8453:0x38fa711b53463c5b0f1c41c831784e6776d286ed",
+            "payments": 54
+          }
+        ]
+      }
+    },
+    "mint_burst_island_60min": {
+      "kind": "mint_burst",
+      "expected": 6,
+      "hit": 6,
+      "miss": 0,
+      "false_alarm": 0,
+      "unexpected_catch": 0,
+      "precision": 1,
+      "recall": 1,
+      "detections": 6,
+      "unexpected_catches_by_shape": {},
+      "false_alarms_by_shape": {},
+      "detail": {
+        "hit": [
+          {
+            "instance": "mint_burst_00173",
+            "minter": "0x77bf9743612fc4d49e092880a0c37db810829078",
+            "registrations": 198
+          },
+          {
+            "instance": "mint_burst_00176",
+            "minter": "0x5fcc7d894c65b6e81afc3f867e00d3329e7c51b9",
+            "registrations": 156
+          },
+          {
+            "instance": "mint_burst_00175",
+            "minter": "0xabddd0cf01a6466054d33771f0a1c308bda26ee4",
+            "registrations": 148
+          },
+          {
+            "instance": "mint_burst_00174",
+            "minter": "0xe766237b0fb2707e4e490bcc8fcdb122f48a69ea",
+            "registrations": 66
+          },
+          {
+            "instance": "mint_burst_00177",
+            "minter": "0x78251608ee564312efba69fa0c3823eb72d78578",
+            "registrations": 44
+          },
+          {
+            "instance": "mint_burst_00172",
+            "minter": "0x5986d4ea24d34de64371a01ba61d4dceae85b00b",
+            "registrations": 27
+          }
+        ],
+        "miss": [],
+        "false_alarm": [],
+        "unexpected_catch": []
+      }
+    },
+    "slow_drain_72h_sum": {
+      "kind": "drain_pattern",
+      "expected": 25,
+      "hit": 25,
+      "miss": 0,
+      "false_alarm": 9,
+      "unexpected_catch": 0,
+      "precision": 0.735,
+      "recall": 1,
+      "detections": 34,
+      "unexpected_catches_by_shape": {},
+      "false_alarms_by_shape": {
+        "x402_micro": 1,
+        "purchase": 8
+      },
+      "detail": {
+        "hit": [
+          {
+            "instance": "drain_00102",
+            "actor": "act_8453_401429",
+            "payee": "eip155:8453:0xa9fb9d100e6958fc8e87a09f69610ccc213e4472",
+            "usd": 1757.89,
+            "payments": 1,
+            "typology": "drain"
+          },
+          {
+            "instance": "drain_00098",
+            "actor": "act_8453_401682",
+            "payee": "eip155:8453:0x8960ea78873b1bcbf4851f44cfc66b16b0ae6547",
+            "usd": 515.91,
+            "payments": 1,
+            "typology": "drain"
+          },
+          {
+            "instance": "drain_00092",
+            "actor": "act_8453_400878",
+            "payee": "eip155:8453:0x103fc1ac0ad4eee9c8d097a910f636708f36e1a4",
+            "usd": 493.12,
+            "payments": 1,
+            "typology": "drain"
+          },
+          {
+            "instance": "drain_00097",
+            "actor": "act_8453_401936",
+            "payee": "eip155:8453:0x3bc32eec35547fc8bfd9d3cca23edb846b66a30d",
+            "usd": 475.66,
+            "payments": 1,
+            "typology": "drain"
+          },
+          {
+            "instance": "drain_00090",
+            "actor": "act_8453_401347",
+            "payee": "eip155:8453:0xab9a287a8a8221d8ff019ad2b54c800c2e685f78",
+            "usd": 468.24,
+            "payments": 1,
+            "typology": "drain"
+          },
+          {
+            "instance": "drain_00093",
+            "actor": "act_8453_401385",
+            "payee": "eip155:8453:0xd37c5b0e0588364ff030d1891970920cc4f42090",
+            "usd": 446.72,
+            "payments": 1,
+            "typology": "drain"
+          },
+          {
+            "instance": "drain_00101",
+            "actor": "act_8453_400918",
+            "payee": "eip155:8453:0x6792f37cb07f73bc98b9c740f198d83b77981c74",
+            "usd": 434.63,
+            "payments": 1,
+            "typology": "drain"
+          },
+          {
+            "instance": "drain_00109",
+            "actor": "act_8453_400377",
+            "payee": "eip155:8453:0x1eacddba2eba9d36a6b108a66c4aef476b6cb9da",
+            "usd": 428.64,
+            "payments": 1,
+            "typology": "drain"
+          },
+          {
+            "instance": "drain_00112",
+            "actor": "act_8453_401622",
+            "payee": "eip155:8453:0xf17d9125082b01a5ff29736ad0b420ef1d3c0269",
+            "usd": 424.84,
+            "payments": 1,
+            "typology": "drain"
+          },
+          {
+            "instance": "drain_00108",
+            "actor": "act_8453_400021",
+            "payee": "eip155:8453:0x062e7f3b84df8143642a6d7642e0ea2caeadbba4",
+            "usd": 420.81,
+            "payments": 1,
+            "typology": "drain"
+          },
+          {
+            "instance": "drain_00100",
+            "actor": "act_8453_401981",
+            "payee": "eip155:8453:0xc756681bfe0572bca3e764213eff03a0b9b8e999",
+            "usd": 414.11,
+            "payments": 1,
+            "typology": "drain"
+          },
+          {
+            "instance": "drain_00106",
+            "actor": "act_8453_400299",
+            "payee": "eip155:8453:0xbbdad16f80b12158c49a8df0dcdc75d35eaf000b",
+            "usd": 389.05,
+            "payments": 1,
+            "typology": "drain"
+          },
+          {
+            "instance": "drain_00094",
+            "actor": "act_8453_401756",
+            "payee": "eip155:8453:0xe715d9338ddb92ca70ab4d98583d0c8182b7c2ee",
+            "usd": 383.79,
+            "payments": 1,
+            "typology": "drain"
+          },
+          {
+            "instance": "drain_00110",
+            "actor": "act_8453_401440",
+            "payee": "eip155:8453:0xb7e882a1d8457a8012ffab149b5311910557b144",
+            "usd": 359.75,
+            "payments": 1,
+            "typology": "drain"
+          },
+          {
+            "instance": "drain_00095",
+            "actor": "act_8453_401988",
+            "payee": "eip155:8453:0x09107e5f5d0a99c840a1c39fe263f29acd995f48",
+            "usd": 358.91,
+            "payments": 1,
+            "typology": "drain"
+          },
+          {
+            "instance": "drain_00107",
+            "actor": "act_8453_400204",
+            "payee": "eip155:8453:0x212e4ec82e7f1ef05c752f62066446eb641684f0",
+            "usd": 358.61,
+            "payments": 1,
+            "typology": "drain"
+          },
+          {
+            "instance": "drain_00089",
+            "actor": "act_8453_401139",
+            "payee": "eip155:8453:0xc59cb641f933f28db64354af693eb79637b46e8e",
+            "usd": 352.14,
+            "payments": 1,
+            "typology": "drain"
+          },
+          {
+            "instance": "drain_00113",
+            "actor": "act_8453_400291",
+            "payee": "eip155:8453:0xdaa0069caa3680620cdd581ccaaa5a2e3d236286",
+            "usd": 345.41,
+            "payments": 1,
+            "typology": "drain"
+          },
+          {
+            "instance": "drain_00096",
+            "actor": "act_8453_400104",
+            "payee": "eip155:8453:0x7fd30610aaec3f065ce5a120f70655d61a489e36",
+            "usd": 331.74,
+            "payments": 1,
+            "typology": "drain"
+          },
+          {
+            "instance": "drain_00091",
+            "actor": "act_8453_400668",
+            "payee": "eip155:8453:0x2a91e32d4724336b6807b07bd338360456b1e512",
+            "usd": 322.35,
+            "payments": 1,
+            "typology": "drain"
+          },
+          {
+            "instance": "drain_00111",
+            "actor": "act_8453_400089",
+            "payee": "eip155:8453:0x13a69c7e0cf690e8ec25c7d87210856e09c41f8a",
+            "usd": 321.92,
+            "payments": 1,
+            "typology": "drain"
+          },
+          {
+            "instance": "drain_00105",
+            "actor": "act_8453_401900",
+            "payee": "eip155:8453:0x4c526f09427b678d669c3653c277ab059719ffd3",
+            "usd": 320.78,
+            "payments": 1,
+            "typology": "drain"
+          },
+          {
+            "instance": "drain_00099",
+            "actor": "act_8453_401586",
+            "payee": "eip155:8453:0x4bb08d6ec3f344e83b858c332ac4ad94ac1e3d70",
+            "usd": 295.74,
+            "payments": 1,
+            "typology": "drain"
+          },
+          {
+            "instance": "drain_00103",
+            "actor": "act_8453_400493",
+            "payee": "eip155:8453:0x1d4da7d900bf00f850b931a4eea235935895b079",
+            "usd": 290.44,
+            "payments": 1,
+            "typology": "drain"
+          },
+          {
+            "instance": "drain_00104",
+            "actor": "act_8453_400977",
+            "payee": "eip155:8453:0xa3ec0066e6b9f11656ec3a2238ef3cbbfdd25ce7",
+            "usd": 288.98,
+            "payments": 1,
+            "typology": "drain"
+          }
+        ],
+        "miss": [],
+        "false_alarm": [
+          {
+            "instance": null,
+            "typology": "x402_micro",
+            "actor": "act_8453_400484",
+            "payee": "eip155:8453:0x783e5fcd92bb13f1e55e96c0f3be68f8a0b8bc2c",
+            "usd": 5929.06,
+            "payments": 3
+          },
+          {
+            "instance": null,
+            "typology": "purchase",
+            "actor": "act_8453_400176",
+            "payee": "eip155:8453:0xae450d9a59670e82a5dbe965bc4641096afa6699",
+            "usd": 850,
+            "payments": 1
+          },
+          {
+            "instance": null,
+            "typology": "purchase",
+            "actor": "act_8453_400824",
+            "payee": "eip155:8453:0x59ee9162d7dac92380127762b5af22e03c7fc25d",
+            "usd": 750,
+            "payments": 1
+          },
+          {
+            "instance": null,
+            "typology": "purchase",
+            "actor": "act_8453_400792",
+            "payee": "eip155:8453:0xceaa1acfc1535ae06bb11a9eaa4f556bab1eac7f",
+            "usd": 650,
+            "payments": 1
+          },
+          {
+            "instance": null,
+            "typology": "purchase",
+            "actor": "act_8453_400183",
+            "payee": "eip155:8453:0x91d49125cc2b19c8b2058989954f0a298f8cc1dc",
+            "usd": 650,
+            "payments": 1
+          },
+          {
+            "instance": null,
+            "typology": "purchase",
+            "actor": "act_8453_400372",
+            "payee": "eip155:8453:0xa126534ad6d24239982265cff249392fb4ed6e0f",
+            "usd": 610,
+            "payments": 1
+          },
+          {
+            "instance": null,
+            "typology": "purchase",
+            "actor": "act_8453_400432",
+            "payee": "eip155:8453:0x3b3cdd32615e9abcdec5d7e2d93d7d07eed235f0",
+            "usd": 470,
+            "payments": 1
+          },
+          {
+            "instance": null,
+            "typology": "purchase",
+            "actor": "act_8453_400556",
+            "payee": "eip155:8453:0xe3f6c66d97bb0657ee21abd8f7b48dd12e15f5da",
+            "usd": 410,
+            "payments": 1
+          },
+          {
+            "instance": null,
+            "typology": "purchase",
+            "actor": "act_8453_400392",
+            "payee": "eip155:8453:0x4ec18532bf793928fe8156e3dda52dae2f4a5fd6",
+            "usd": 330,
+            "payments": 1
+          }
+        ],
+        "unexpected_catch": []
+      }
+    },
+    "slow_drain_72h_dominant_share": {
+      "kind": "drain_pattern",
+      "expected": 0,
+      "hit": 0,
+      "miss": 0,
+      "false_alarm": 1,
+      "unexpected_catch": 0,
+      "precision": 0,
+      "recall": null,
+      "detections": 1,
+      "unexpected_catches_by_shape": {},
+      "false_alarms_by_shape": {
+        "x402_micro": 1
+      },
+      "detail": {
+        "hit": [],
+        "miss": [],
+        "false_alarm": [
+          {
+            "instance": null,
+            "typology": "x402_micro",
+            "actor": "act_8453_400484",
+            "payee": "eip155:8453:0x783e5fcd92bb13f1e55e96c0f3be68f8a0b8bc2c",
+            "usd": 5929.06,
+            "payments": 3,
+            "sink_share": 1,
+            "amount_cv": 1.732
+          }
+        ],
+        "unexpected_catch": []
+      }
+    },
+    "drain_emptied_80pct": {
+      "kind": "drain_pattern",
+      "expected": 25,
+      "hit": 25,
+      "miss": 0,
+      "false_alarm": 0,
+      "unexpected_catch": 0,
+      "precision": 1,
+      "recall": 1,
+      "detections": 25,
+      "unexpected_catches_by_shape": {},
+      "false_alarms_by_shape": {},
+      "detail": {
+        "hit": [
+          {
+            "instance": "drain_00089",
+            "actor": "act_8453_401139",
+            "tx": "0xcfb0d529649ebb757b33adf04384ce9d9f8d3ebd4b5434884ba50f6bd20fa4cf",
+            "usd": 352.14,
+            "fraction_of_balance": 1,
+            "typology": "drain"
+          },
+          {
+            "instance": "drain_00094",
+            "actor": "act_8453_401756",
+            "tx": "0x01b06898fde215cd0d78ae2e7d7296b01e5cebbd51f27874adac904edddc2941",
+            "usd": 383.79,
+            "fraction_of_balance": 1,
+            "typology": "drain"
+          },
+          {
+            "instance": "drain_00096",
+            "actor": "act_8453_400104",
+            "tx": "0x321a9773ce14a29a2009dce9d6d82fd6bd258fddd938c0de372542d7009bd374",
+            "usd": 331.74,
+            "fraction_of_balance": 1,
+            "typology": "drain"
+          },
+          {
+            "instance": "drain_00113",
+            "actor": "act_8453_400291",
+            "tx": "0xfb83ccf4dbbd963d811f32a3227311000048feb666b8ab30e69d1d7016b773fd",
+            "usd": 345.41,
+            "fraction_of_balance": 1,
+            "typology": "drain"
+          },
+          {
+            "instance": "drain_00107",
+            "actor": "act_8453_400204",
+            "tx": "0x7918072edfa905f9920fa3161bd619ee342cb8ee9ec9e0a1d9e6b04ff5f19806",
+            "usd": 358.61,
+            "fraction_of_balance": 1,
+            "typology": "drain"
+          },
+          {
+            "instance": "drain_00105",
+            "actor": "act_8453_401900",
+            "tx": "0xe92160d698b4a61f1624285ad709884751deb6ea756f053f338b4d4a68c971de",
+            "usd": 320.78,
+            "fraction_of_balance": 1,
+            "typology": "drain"
+          },
+          {
+            "instance": "drain_00112",
+            "actor": "act_8453_401622",
+            "tx": "0x65c51c3d1eef413beed31be3d37a4602180135c9c7df787beb690690d08fc02f",
+            "usd": 424.84,
+            "fraction_of_balance": 1,
+            "typology": "drain"
+          },
+          {
+            "instance": "drain_00111",
+            "actor": "act_8453_400089",
+            "tx": "0x24893afee7abb017c02a3273e1e31620db8da0b403dd59673be1258684062b5f",
+            "usd": 321.92,
+            "fraction_of_balance": 1,
+            "typology": "drain"
+          },
+          {
+            "instance": "drain_00090",
+            "actor": "act_8453_401347",
+            "tx": "0x1d15c69fa4cca1a75c1ab4935dbbf02b68035356643af50a0d416caa1efe45f5",
+            "usd": 468.24,
+            "fraction_of_balance": 1,
+            "typology": "drain"
+          },
+          {
+            "instance": "drain_00100",
+            "actor": "act_8453_401981",
+            "tx": "0x44d9a91b2030833e5efb2f8f42d48d31a79f55db021b05ae33488273c1c68dab",
+            "usd": 414.11,
+            "fraction_of_balance": 1,
+            "typology": "drain"
+          },
+          {
+            "instance": "drain_00103",
+            "actor": "act_8453_400493",
+            "tx": "0xfa475bd666c63fb904eb147608f0ac4ecffd032a2722029707689599623881d6",
+            "usd": 290.44,
+            "fraction_of_balance": 1,
+            "typology": "drain"
+          },
+          {
+            "instance": "drain_00104",
+            "actor": "act_8453_400977",
+            "tx": "0x3e0a26598799551acc8953e07addc7e8cdb5e85796d272716052078e69292498",
+            "usd": 288.98,
+            "fraction_of_balance": 1,
+            "typology": "drain"
+          },
+          {
+            "instance": "drain_00091",
+            "actor": "act_8453_400668",
+            "tx": "0x5393506882086d0aab959bbd968370c77c1f3d7160e768131792ef39885452b9",
+            "usd": 322.35,
+            "fraction_of_balance": 1,
+            "typology": "drain"
+          },
+          {
+            "instance": "drain_00106",
+            "actor": "act_8453_400299",
+            "tx": "0xdf22fba530948f7e7853da8f71ec5d16460ad3e3cf8e19761daffe9a1b1e78dc",
+            "usd": 389.05,
+            "fraction_of_balance": 1,
+            "typology": "drain"
+          },
+          {
+            "instance": "drain_00099",
+            "actor": "act_8453_401586",
+            "tx": "0x22079f09bd63721b4bb915467408b02a494f525d6da55c4cbf46cb5e66daac23",
+            "usd": 295.74,
+            "fraction_of_balance": 1,
+            "typology": "drain"
+          },
+          {
+            "instance": "drain_00101",
+            "actor": "act_8453_400918",
+            "tx": "0xdd4c20e1f71d08b8ca38b999102fa588b90dcba38945534d413dab20d7f23487",
+            "usd": 434.63,
+            "fraction_of_balance": 1,
+            "typology": "drain"
+          },
+          {
+            "instance": "drain_00109",
+            "actor": "act_8453_400377",
+            "tx": "0xfe784c1ecf93c8818ddf545ff4677719d99ae0b09ef58d0015a47a292e06e7fb",
+            "usd": 428.64,
+            "fraction_of_balance": 1,
+            "typology": "drain"
+          },
+          {
+            "instance": "drain_00095",
+            "actor": "act_8453_401988",
+            "tx": "0xc6420eb9b4b6435afd39a5c3dd497f86721e4417c471a3bfa89887290fb7936d",
+            "usd": 358.91,
+            "fraction_of_balance": 1,
+            "typology": "drain"
+          },
+          {
+            "instance": "drain_00102",
+            "actor": "act_8453_401429",
+            "tx": "0xcdf9fc6b34ffebbb1784862129cdac143e2bf3f01b823fa8976ee78858225e85",
+            "usd": 1757.89,
+            "fraction_of_balance": 1,
+            "typology": "drain"
+          },
+          {
+            "instance": "drain_00108",
+            "actor": "act_8453_400021",
+            "tx": "0x3a4efc67ddb24f510ede72d27be68b2c12436a1210ffb3a7977c71906d86a590",
+            "usd": 420.81,
+            "fraction_of_balance": 1,
+            "typology": "drain"
+          },
+          {
+            "instance": "drain_00098",
+            "actor": "act_8453_401682",
+            "tx": "0xa34dce4bd408f59abe0317916d2eb588dd632beeab68c2c0311be8eb7aece91b",
+            "usd": 515.91,
+            "fraction_of_balance": 1,
+            "typology": "drain"
+          },
+          {
+            "instance": "drain_00092",
+            "actor": "act_8453_400878",
+            "tx": "0x902af1cea9874359b8e9eb47bc01cb6dd93d4cb1d03ac87664a7d6adc40ec820",
+            "usd": 493.12,
+            "fraction_of_balance": 1,
+            "typology": "drain"
+          },
+          {
+            "instance": "drain_00110",
+            "actor": "act_8453_401440",
+            "tx": "0xa3411baf8f8a499819c2a771b21de49336f7a94ae258e3b997e3f11b2d4e62a8",
+            "usd": 359.75,
+            "fraction_of_balance": 1,
+            "typology": "drain"
+          },
+          {
+            "instance": "drain_00097",
+            "actor": "act_8453_401936",
+            "tx": "0x018bda0d0bc14f8ca97b7790b2cd64f86c0b831f6afc83a5bf343df48585b699",
+            "usd": 475.66,
+            "fraction_of_balance": 1,
+            "typology": "drain"
+          },
+          {
+            "instance": "drain_00093",
+            "actor": "act_8453_401385",
+            "tx": "0xca14fc87d0bac5a7e29290feb36963a36303ea1b8ef57b6242d81b5a1bb31de6",
+            "usd": 446.72,
+            "fraction_of_balance": 1,
+            "typology": "drain"
+          }
+        ],
+        "miss": [],
+        "false_alarm": [],
+        "unexpected_catch": []
+      }
+    },
+    "slow_drain_72h_emptied_80pct": {
+      "kind": "drain_pattern",
+      "expected": 25,
+      "hit": 25,
+      "miss": 0,
+      "false_alarm": 1,
+      "unexpected_catch": 0,
+      "precision": 0.962,
+      "recall": 1,
+      "detections": 26,
+      "unexpected_catches_by_shape": {},
+      "false_alarms_by_shape": {
+        "x402_micro": 1
+      },
+      "detail": {
+        "hit": [
+          {
+            "instance": "drain_00102",
+            "actor": "act_8453_401429",
+            "payee": "eip155:8453:0xa9fb9d100e6958fc8e87a09f69610ccc213e4472",
+            "usd": 1757.89,
+            "payments": 1,
+            "typology": "drain"
+          },
+          {
+            "instance": "drain_00098",
+            "actor": "act_8453_401682",
+            "payee": "eip155:8453:0x8960ea78873b1bcbf4851f44cfc66b16b0ae6547",
+            "usd": 515.91,
+            "payments": 1,
+            "typology": "drain"
+          },
+          {
+            "instance": "drain_00092",
+            "actor": "act_8453_400878",
+            "payee": "eip155:8453:0x103fc1ac0ad4eee9c8d097a910f636708f36e1a4",
+            "usd": 493.12,
+            "payments": 1,
+            "typology": "drain"
+          },
+          {
+            "instance": "drain_00097",
+            "actor": "act_8453_401936",
+            "payee": "eip155:8453:0x3bc32eec35547fc8bfd9d3cca23edb846b66a30d",
+            "usd": 475.66,
+            "payments": 1,
+            "typology": "drain"
+          },
+          {
+            "instance": "drain_00090",
+            "actor": "act_8453_401347",
+            "payee": "eip155:8453:0xab9a287a8a8221d8ff019ad2b54c800c2e685f78",
+            "usd": 468.24,
+            "payments": 1,
+            "typology": "drain"
+          },
+          {
+            "instance": "drain_00093",
+            "actor": "act_8453_401385",
+            "payee": "eip155:8453:0xd37c5b0e0588364ff030d1891970920cc4f42090",
+            "usd": 446.72,
+            "payments": 1,
+            "typology": "drain"
+          },
+          {
+            "instance": "drain_00101",
+            "actor": "act_8453_400918",
+            "payee": "eip155:8453:0x6792f37cb07f73bc98b9c740f198d83b77981c74",
+            "usd": 434.63,
+            "payments": 1,
+            "typology": "drain"
+          },
+          {
+            "instance": "drain_00109",
+            "actor": "act_8453_400377",
+            "payee": "eip155:8453:0x1eacddba2eba9d36a6b108a66c4aef476b6cb9da",
+            "usd": 428.64,
+            "payments": 1,
+            "typology": "drain"
+          },
+          {
+            "instance": "drain_00112",
+            "actor": "act_8453_401622",
+            "payee": "eip155:8453:0xf17d9125082b01a5ff29736ad0b420ef1d3c0269",
+            "usd": 424.84,
+            "payments": 1,
+            "typology": "drain"
+          },
+          {
+            "instance": "drain_00108",
+            "actor": "act_8453_400021",
+            "payee": "eip155:8453:0x062e7f3b84df8143642a6d7642e0ea2caeadbba4",
+            "usd": 420.81,
+            "payments": 1,
+            "typology": "drain"
+          },
+          {
+            "instance": "drain_00100",
+            "actor": "act_8453_401981",
+            "payee": "eip155:8453:0xc756681bfe0572bca3e764213eff03a0b9b8e999",
+            "usd": 414.11,
+            "payments": 1,
+            "typology": "drain"
+          },
+          {
+            "instance": "drain_00106",
+            "actor": "act_8453_400299",
+            "payee": "eip155:8453:0xbbdad16f80b12158c49a8df0dcdc75d35eaf000b",
+            "usd": 389.05,
+            "payments": 1,
+            "typology": "drain"
+          },
+          {
+            "instance": "drain_00094",
+            "actor": "act_8453_401756",
+            "payee": "eip155:8453:0xe715d9338ddb92ca70ab4d98583d0c8182b7c2ee",
+            "usd": 383.79,
+            "payments": 1,
+            "typology": "drain"
+          },
+          {
+            "instance": "drain_00110",
+            "actor": "act_8453_401440",
+            "payee": "eip155:8453:0xb7e882a1d8457a8012ffab149b5311910557b144",
+            "usd": 359.75,
+            "payments": 1,
+            "typology": "drain"
+          },
+          {
+            "instance": "drain_00095",
+            "actor": "act_8453_401988",
+            "payee": "eip155:8453:0x09107e5f5d0a99c840a1c39fe263f29acd995f48",
+            "usd": 358.91,
+            "payments": 1,
+            "typology": "drain"
+          },
+          {
+            "instance": "drain_00107",
+            "actor": "act_8453_400204",
+            "payee": "eip155:8453:0x212e4ec82e7f1ef05c752f62066446eb641684f0",
+            "usd": 358.61,
+            "payments": 1,
+            "typology": "drain"
+          },
+          {
+            "instance": "drain_00089",
+            "actor": "act_8453_401139",
+            "payee": "eip155:8453:0xc59cb641f933f28db64354af693eb79637b46e8e",
+            "usd": 352.14,
+            "payments": 1,
+            "typology": "drain"
+          },
+          {
+            "instance": "drain_00113",
+            "actor": "act_8453_400291",
+            "payee": "eip155:8453:0xdaa0069caa3680620cdd581ccaaa5a2e3d236286",
+            "usd": 345.41,
+            "payments": 1,
+            "typology": "drain"
+          },
+          {
+            "instance": "drain_00096",
+            "actor": "act_8453_400104",
+            "payee": "eip155:8453:0x7fd30610aaec3f065ce5a120f70655d61a489e36",
+            "usd": 331.74,
+            "payments": 1,
+            "typology": "drain"
+          },
+          {
+            "instance": "drain_00091",
+            "actor": "act_8453_400668",
+            "payee": "eip155:8453:0x2a91e32d4724336b6807b07bd338360456b1e512",
+            "usd": 322.35,
+            "payments": 1,
+            "typology": "drain"
+          },
+          {
+            "instance": "drain_00111",
+            "actor": "act_8453_400089",
+            "payee": "eip155:8453:0x13a69c7e0cf690e8ec25c7d87210856e09c41f8a",
+            "usd": 321.92,
+            "payments": 1,
+            "typology": "drain"
+          },
+          {
+            "instance": "drain_00105",
+            "actor": "act_8453_401900",
+            "payee": "eip155:8453:0x4c526f09427b678d669c3653c277ab059719ffd3",
+            "usd": 320.78,
+            "payments": 1,
+            "typology": "drain"
+          },
+          {
+            "instance": "drain_00099",
+            "actor": "act_8453_401586",
+            "payee": "eip155:8453:0x4bb08d6ec3f344e83b858c332ac4ad94ac1e3d70",
+            "usd": 295.74,
+            "payments": 1,
+            "typology": "drain"
+          },
+          {
+            "instance": "drain_00103",
+            "actor": "act_8453_400493",
+            "payee": "eip155:8453:0x1d4da7d900bf00f850b931a4eea235935895b079",
+            "usd": 290.44,
+            "payments": 1,
+            "typology": "drain"
+          },
+          {
+            "instance": "drain_00104",
+            "actor": "act_8453_400977",
+            "payee": "eip155:8453:0xa3ec0066e6b9f11656ec3a2238ef3cbbfdd25ce7",
+            "usd": 288.98,
+            "payments": 1,
+            "typology": "drain"
+          }
+        ],
+        "miss": [],
+        "false_alarm": [
+          {
+            "instance": null,
+            "typology": "x402_micro",
+            "actor": "act_8453_400484",
+            "payee": "eip155:8453:0x783e5fcd92bb13f1e55e96c0f3be68f8a0b8bc2c",
+            "usd": 5929.06,
+            "payments": 3
+          }
+        ],
+        "unexpected_catch": []
+      }
+    },
+    "swept_to_unit": {
+      "kind": "swept_to_unit",
+      "expected": 60,
+      "hit": 59,
+      "miss": 1,
+      "false_alarm": 48,
+      "unexpected_catch": 24,
+      "precision": 0.551,
+      "recall": 0.983,
+      "detections": 176,
+      "unexpected_catches_by_shape": {
+        "sweep_campaign": 8,
+        "drain": 13,
+        "drain_small": 3
+      },
+      "false_alarms_by_shape": {
+        "own_cashout": 41,
+        "x402_micro": 7
+      },
+      "detail": {
+        "hit": [
+          {
+            "instance": "gasless_sweep_00060",
+            "actor": "act_8453_400958",
+            "tx": "0x9d5ae3bee82967d7473f66dcbeb0b5c8fef3ad64ba2a9b175235160ae0b9e2eb",
+            "usd": 340.088825,
+            "receiver": "eip155:8453:0x638830127f302e80bb94190fc4c17f161fbe8d20",
+            "typology": "gasless_sweep"
+          },
+          {
+            "instance": "gasless_sweep_00042",
+            "actor": "act_8453_401389",
+            "tx": "0xd7dbbf695667c783081259325a54deb4dfd0811f77e929dbc640d6eb1e8bb037",
+            "usd": 60,
+            "receiver": "eip155:8453:0x8ac0b25c2df41a5bb6aed4c4da46428cdb59b7e1",
+            "typology": "gasless_sweep"
+          },
+          {
+            "instance": "sweep_unit_00015",
+            "actor": "act_8453_401325",
+            "tx": "0x03897a86eece764eacb91693f193b3bd1c2ab4ecd4c1775bf292bd74ed6b43fd",
+            "usd": 3.492967,
+            "receiver": "eip155:8453:0xb19075e6dfbb333d0bba1a72e871c9e34ba043b7",
+            "typology": "sweep_unit"
+          },
+          {
+            "instance": "sweep_unit_00002",
+            "actor": "act_8453_400153",
+            "tx": "0xf23785fbb2518fe7af75e17bb3a04b8bbabb68477806c1a52f10b5d463f63b53",
+            "usd": 0.306846,
+            "receiver": "eip155:8453:0xe99450159b55156f0464eb48e0d4e02682f6a743",
+            "typology": "sweep_unit"
+          },
+          {
+            "instance": "sweep_unit_00025",
+            "actor": "act_8453_400173",
+            "tx": "0x149a5ba6b9618484f744b263aa7e3269af27e6b356419b87d00c5f01b5bb49a0",
+            "usd": 28.934522,
+            "receiver": "eip155:8453:0xd046d18db50c3ee77836474c086e75c384e06724",
+            "typology": "sweep_unit"
+          },
+          {
+            "instance": "sweep_unit_00005",
+            "actor": "act_8453_401477",
+            "tx": "0xe0d7aab88d7419c92e850147ae5bab9f8843e8e40cfc8983413f76267ebdcaec",
+            "usd": 0.988179,
+            "receiver": "eip155:8453:0xb92f29ffefb0829cc8b41e917e8100f17b1edb12",
+            "typology": "sweep_unit"
+          },
+          {
+            "instance": "gasless_sweep_00059",
+            "actor": "act_8453_401578",
+            "tx": "0x95655921bf5f461ad3d6dc10f899ac6023a8fb9d4a1b8d32b25de70a30efb1f0",
+            "usd": 56,
+            "receiver": "eip155:8453:0x9b38ba978ef62750200997447e4677970ef502ce",
+            "typology": "gasless_sweep"
+          },
+          {
+            "instance": "sweep_unit_00004",
+            "actor": "act_8453_401897",
+            "tx": "0x5534d204612011e4f3782a8b82c4667998603501c99151378bada572ae5d42d7",
+            "usd": 6.481106,
+            "receiver": "eip155:8453:0xb91f4c23c74fc9a923e5f28e862dcd0e06de8ce9",
+            "typology": "sweep_unit"
+          },
+          {
+            "instance": "sweep_unit_00027",
+            "actor": "act_8453_401845",
+            "tx": "0x150e178b883553a5d1e5072615a2887c52dae32e7cc8ac60bdf6d0997e6f0778",
+            "usd": 422.254008,
+            "receiver": "eip155:8453:0x3a6492dad14f435799eb191d7b172004196f7af9",
+            "typology": "sweep_unit"
+          },
+          {
+            "instance": "sweep_unit_00031",
+            "actor": "act_8453_400751",
+            "tx": "0x5a63096fad3db23cb3d5c9d73c329bd1f38309b52ce83dd4b60da52029a43ace",
+            "usd": 1.537909,
+            "receiver": "eip155:8453:0x031ce70c4a3a4011cf3d23d8cefbf73fa53376ef",
+            "typology": "sweep_unit"
+          },
+          {
+            "instance": "gasless_sweep_00046",
+            "actor": "act_8453_401832",
+            "tx": "0x84cfea43ab207ccf48f71e004d964ebabffd9ad6ec684cee91ba4733488db467",
+            "usd": 1.062725,
+            "receiver": "eip155:8453:0xf1776f3ebb753d939f3cd6acf4d4c61b27e47e9d",
+            "typology": "gasless_sweep"
+          },
+          {
+            "instance": "sweep_unit_00034",
+            "actor": "act_8453_401711",
+            "tx": "0xe9b10ddc889766fe25dfec365f5087aa09f4063a6905f10ea736cebe556711e6",
+            "usd": 0.297009,
+            "receiver": "eip155:8453:0x12b4e3440cdbc155af07131de2d1a24a6a0bc761",
+            "typology": "sweep_unit"
+          },
+          {
+            "instance": "sweep_unit_00007",
+            "actor": "act_8453_400508",
+            "tx": "0x19103feab5b823239cf5113281dd8d18432b80a59e484c258dec8791a71018b3",
+            "usd": 0.048938,
+            "receiver": "eip155:8453:0xe442f9880e616cb5be9a643548ab2a0fb019140f",
+            "typology": "sweep_unit"
+          },
+          {
+            "instance": "gasless_sweep_00058",
+            "actor": "act_8453_401155",
+            "tx": "0x20dc0ee1be3ec761c44712704d120f24586d80d11dd09b705bb67fb2a508410e",
+            "usd": 0.614908,
+            "receiver": "eip155:8453:0xc89bb8b7fa96373135cdaabedd53ec696a227681",
+            "typology": "gasless_sweep"
+          },
+          {
+            "instance": "sweep_unit_00026",
+            "actor": "act_8453_400614",
+            "tx": "0x0fbd4f6b7bbac89fa48895ae28b4bf5ea59fe64ec7cce9aa64a51c21acd6a32f",
+            "usd": 36.578436,
+            "receiver": "eip155:8453:0x8a4aed927267cfd5b5d4f2fe3c96ee3150322dae",
+            "typology": "sweep_unit"
+          },
+          {
+            "instance": "sweep_unit_00008",
+            "actor": "act_8453_400093",
+            "tx": "0x32ec37134e2724f10cd76e53b108be3661217a326830c973ca91e1ed10555776",
+            "usd": 0.49152,
+            "receiver": "eip155:8453:0x338b7783a94e7ad9ba56ed051c7f7c4063124235",
+            "typology": "sweep_unit"
+          },
+          {
+            "instance": "gasless_sweep_00045",
+            "actor": "act_8453_401866",
+            "tx": "0x9479427bad261b564e44c7a745b3bd255285e8e1114ea474b7e6f33e643e40f7",
+            "usd": 0.579125,
+            "receiver": "eip155:8453:0xadf513f26411a239c09c59dc68de43a9164e33c1",
+            "typology": "gasless_sweep"
+          },
+          {
+            "instance": "sweep_unit_00029",
+            "actor": "act_8453_401584",
+            "tx": "0x0704fe73a59744c70e50f4741269d0c787007cdf1d28ee1d291b1b3e51535bdc",
+            "usd": 0.396386,
+            "receiver": "eip155:8453:0xa7e924582a5acf755ad93c6b69f6045d7d97bff3",
+            "typology": "sweep_unit"
+          },
+          {
+            "instance": "gasless_sweep_00053",
+            "actor": "act_8453_400039",
+            "tx": "0x961c59d35135b8b92b045a693d07e6f1968f0c219bc8b4b8719ef0944a46b8df",
+            "usd": 0.75498,
+            "receiver": "eip155:8453:0x08c8e0aa8e4f76975845e0b6f55a6e710d8d9461",
+            "typology": "gasless_sweep"
+          },
+          {
+            "instance": "sweep_unit_00011",
+            "actor": "act_8453_401888",
+            "tx": "0x73a20412d616076143722fa1b07d7df4866e5f92a2ac2cd5512ba5ea9a505695",
+            "usd": 0.593748,
+            "receiver": "eip155:8453:0x0cb1b04fc17ca60c37792e0b23fa302d617f969d",
+            "typology": "sweep_unit"
+          },
+          {
+            "instance": "gasless_sweep_00057",
+            "actor": "act_8453_400246",
+            "tx": "0xd0ce48245f5a61e47fd0c45ab05ef1150cdddd195b95739c4963a87dcf51b930",
+            "usd": 38.701243,
+            "receiver": "eip155:8453:0x8fade76c65ab000a7dd6c62ce71c1928a5f0de11",
+            "typology": "gasless_sweep"
+          },
+          {
+            "instance": "gasless_sweep_00047",
+            "actor": "act_8453_400598",
+            "tx": "0x18f09a8679f670065407de01bd7ba2541d5f66e4ca25ef46d94e73973b4ffaa1",
+            "usd": 44.171062,
+            "receiver": "eip155:8453:0x680a82562f29862cddd867ca23d2f338e8811fd7",
+            "typology": "gasless_sweep"
+          },
+          {
+            "instance": "sweep_unit_00022",
+            "actor": "act_8453_401972",
+            "tx": "0x81e5c1b920dec0b69da16595d6017396154a2f3e0bdcf41b8c38929c0c63dd4e",
+            "usd": 0.259386,
+            "receiver": "eip155:8453:0xa344ee2f9bf6b9187c8e303a921e621c63148d66",
+            "typology": "sweep_unit"
+          },
+          {
+            "instance": "gasless_sweep_00054",
+            "actor": "act_8453_400557",
+            "tx": "0x3b153d0d1d833ee2077ed08b552bb25f7eedd0aa507b7a8f26061db57f604e78",
+            "usd": 109.892106,
+            "receiver": "eip155:8453:0x8fa37bcdbf7bedc9566dbe717197d4b785e52b0c",
+            "typology": "gasless_sweep"
+          },
+          {
+            "instance": "gasless_sweep_00044",
+            "actor": "act_8453_401409",
+            "tx": "0x9cf44ccdc935e2349ba4cac9eafbeb37425ef712ecdf2a82d953638a936a46ea",
+            "usd": 0.350761,
+            "receiver": "eip155:8453:0x206b1674414ad8402a2f2edb5d9988d0fc2f70dd",
+            "typology": "gasless_sweep"
+          },
+          {
+            "instance": "sweep_unit_00012",
+            "actor": "act_8453_401853",
+            "tx": "0x528577044824c8266803e5f35073c436836c91c31924afffa57f77a1a3166b88",
+            "usd": 0.582623,
+            "receiver": "eip155:8453:0x79da0719652246c59b42719cf91a91ad695b90ac",
+            "typology": "sweep_unit"
+          },
+          {
+            "instance": "gasless_sweep_00052",
+            "actor": "act_8453_400171",
+            "tx": "0x540cee4bf9ea1aa2b494ec8f6f1cd926b8b3fd618991d7ddecf55b1b63907857",
+            "usd": 49.987215,
+            "receiver": "eip155:8453:0x81b1c3a7fed6645932665a8939ce6cf6357c60a3",
+            "typology": "gasless_sweep"
+          },
+          {
+            "instance": "sweep_unit_00028",
+            "actor": "act_8453_401309",
+            "tx": "0x08991f9274980f340e3879bf0b05ab3b8c905c13db59d82ea574b433ee71d9dd",
+            "usd": 0.732568,
+            "receiver": "eip155:8453:0xb3b5b7f4cd87c061353d5aed5afac12129a2ae6e",
+            "typology": "sweep_unit"
+          },
+          {
+            "instance": "gasless_sweep_00055",
+            "actor": "act_8453_401767",
+            "tx": "0xf810ad9553ed4144a0ab28603fe02492e96120e11d7a24197038c37f372453c6",
+            "usd": 1.332226,
+            "receiver": "eip155:8453:0x736572717d76111161817f3be354e9732aa6e19d",
+            "typology": "gasless_sweep"
+          },
+          {
+            "instance": "sweep_unit_00024",
+            "actor": "act_8453_401320",
+            "tx": "0xe8fae961c5a53ed0a1f13baf7fb7defdf08480eef0aff75e9d4b9a2515934aea",
+            "usd": 0.535308,
+            "receiver": "eip155:8453:0xba562dbdb06d658feffe7ef3e0456564cf6e49d9",
+            "typology": "sweep_unit"
+          },
+          {
+            "instance": "sweep_unit_00033",
+            "actor": "act_8453_401255",
+            "tx": "0x3d7b1287a806016f55affe7b38ff9ed76b66b83de7c1c21be0b857186a848d32",
+            "usd": 0.68585,
+            "receiver": "eip155:8453:0x96c7c953fbfc47050d226a619d6be41ac2cf3a0a",
+            "typology": "sweep_unit"
+          },
+          {
+            "instance": "sweep_unit_00019",
+            "actor": "act_8453_400432",
+            "tx": "0x20a7724ef8e5279d190455f9e104fc6f495d70a83a556ffacf893de74ce6ce9d",
+            "usd": 242.68485,
+            "receiver": "eip155:8453:0x670d7e1ad0fd163fad99d3447a5bceb6a6817dd6",
+            "typology": "sweep_unit"
+          },
+          {
+            "instance": "sweep_unit_00009",
+            "actor": "act_8453_401464",
+            "tx": "0xd2983e42c13150829052bc8380cea44e745fd73d7f9f0db824260d1334c89db3",
+            "usd": 9.86689,
+            "receiver": "eip155:8453:0xf08542b20ea6e2f6d2c1e04d1341f63a68a885d6",
+            "typology": "sweep_unit"
+          },
+          {
+            "instance": "sweep_unit_00023",
+            "actor": "act_8453_400944",
+            "tx": "0xf21019bddcd50a52f941332051d3ffaae87180d82f74d6573540783b46325ec8",
+            "usd": 0.277559,
+            "receiver": "eip155:8453:0x8c65c82a7bbc2bb6cba50149c63769cb97654c6a",
+            "typology": "sweep_unit"
+          },
+          {
+            "instance": "sweep_unit_00003",
+            "actor": "act_8453_400043",
+            "tx": "0x9d50b884098ca2c67a38a82e559925bb756bf771d90c362951b42ced4a6818e1",
+            "usd": 0.530432,
+            "receiver": "eip155:8453:0xbd0a0e7c6f5d5910ccd98e3fa8d27d72376357fc",
+            "typology": "sweep_unit"
+          },
+          {
+            "instance": "sweep_unit_00035",
+            "actor": "act_8453_401085",
+            "tx": "0xcbce04685a3c9f490405a58ce932978ec037906d3cfe71f4977d63c0c9ec550f",
+            "usd": 141.587126,
+            "receiver": "eip155:8453:0x1009125cb2eb48d85cc5325ccd991670ab1da2d2",
+            "typology": "sweep_unit"
+          },
+          {
+            "instance": "gasless_sweep_00043",
+            "actor": "act_8453_400409",
+            "tx": "0x7c968ce9015d41c59459412e9dd955a55e519129266e2c117fc2eb24aae87b2a",
+            "usd": 0.450344,
+            "receiver": "eip155:8453:0x341cbfd508466486ae27a5576e40eafc5fc97b85",
+            "typology": "gasless_sweep"
+          },
+          {
+            "instance": "sweep_unit_00016",
+            "actor": "act_8453_401288",
+            "tx": "0xaf2cd97ba84c34cd70a2bf60bde3286e3188c86df3298c638895ae5f6bb5a2a7",
+            "usd": 0.454953,
+            "receiver": "eip155:8453:0x881243002c93a181adbc4b400d858cb9eae5e323",
+            "typology": "sweep_unit"
+          },
+          {
+            "instance": "sweep_unit_00018",
+            "actor": "act_8453_400681",
+            "tx": "0x2342d1c82adabfd18cce92c2d99ebe6067c9a65ca15282ece9abd53acc07ed91",
+            "usd": 149.814722,
+            "receiver": "eip155:8453:0x0d2b9351bd40d57c6271a8ad444d137fbdc7b26c",
+            "typology": "sweep_unit"
+          },
+          {
+            "instance": "sweep_unit_00013",
+            "actor": "act_8453_401302",
+            "tx": "0xb9b028018574db0a03d776fb77eecc601312f482b0a917ab3bcec06237bed4bc",
+            "usd": 0.71778,
+            "receiver": "eip155:8453:0x53b3e383439677d46cbffcca5476bf2b42b0112c",
+            "typology": "sweep_unit"
+          },
+          {
+            "instance": "gasless_sweep_00056",
+            "actor": "act_8453_400503",
+            "tx": "0x3b15f959c9dbb69a42d43e0879d115a7f36185f7fe392872577ec88a961956bc",
+            "usd": 0.517143,
+            "receiver": "eip155:8453:0x4f61209eea14a8d530ea135f85eb05c5e9d4e549",
+            "typology": "gasless_sweep"
+          },
+          {
+            "instance": "sweep_unit_00038",
+            "actor": "act_8453_400599",
+            "tx": "0x82e5182f9b51bc75d8c4f9ad42b6bff8a9c87575cb06bea741dba0c1accd27bb",
+            "usd": 0.348025,
+            "receiver": "eip155:8453:0x83110a4c166d2d69ed8d0b7ced0feebe664588ea",
+            "typology": "sweep_unit"
+          },
+          {
+            "instance": "sweep_unit_00017",
+            "actor": "act_8453_400307",
+            "tx": "0xc77b4081527ed4fc1e6ede79840d3738c87dcce402297a27d58b514ab2cc6c8c",
+            "usd": 0.170683,
+            "receiver": "eip155:8453:0xd40c0db45c5ba5e62c7dc2a89bd525367407d146",
+            "typology": "sweep_unit"
+          },
+          {
+            "instance": "sweep_unit_00037",
+            "actor": "act_8453_401170",
+            "tx": "0xe9ab7323b6af0ac9e8392b04d636977250bbaf09e1d49b5bd372b86445157ae1",
+            "usd": 0.98072,
+            "receiver": "eip155:8453:0x402fcd42ed7eccc520d23b57d02b19879ed0bb75",
+            "typology": "sweep_unit"
+          },
+          {
+            "instance": "sweep_unit_00030",
+            "actor": "act_8453_400531",
+            "tx": "0x869df49619ecbb2debe5ba4dd3cdb998703b754f38fc3e633dc2a16ece7f4748",
+            "usd": 0.278793,
+            "receiver": "eip155:8453:0xd7750a4ce315f7a851b07919dec0387963379fcd",
+            "typology": "sweep_unit"
+          },
+          {
+            "instance": "sweep_unit_00039",
+            "actor": "act_8453_401663",
+            "tx": "0xf91a4aaf156af54fbabcb31ce7a1c76289d98bb98cdbbb1fb49ad9ffbc272fec",
+            "usd": 0.512017,
+            "receiver": "eip155:8453:0xe2c8485f52542b782024746fac1aff28f707105d",
+            "typology": "sweep_unit"
+          },
+          {
+            "instance": "gasless_sweep_00051",
+            "actor": "act_8453_400569",
+            "tx": "0xba363832bafd117b0388747cb7a343fae5373e14b7dab33bff7c7a3be30d2c8a",
+            "usd": 0.92442,
+            "receiver": "eip155:8453:0x296c7affe4577aec6dc6ed7d57a0c4787715b33d",
+            "typology": "gasless_sweep"
+          },
+          {
+            "instance": "sweep_unit_00021",
+            "actor": "act_8453_400018",
+            "tx": "0xe3763eaff758609ca051ab00dabcb7a9631c600d0377619768f8ab15ee7f7f2d",
+            "usd": 0.441286,
+            "receiver": "eip155:8453:0xc4596e86bda5af730902a0a034be67e6f87041b3",
+            "typology": "sweep_unit"
+          },
+          {
+            "instance": "sweep_unit_00010",
+            "actor": "act_8453_400123",
+            "tx": "0xffa0567401a5ee9b43c4b3b7dc253e92e38fc97702f8f24e08eefd0fb13266ce",
+            "usd": 0.014816,
+            "receiver": "eip155:8453:0xeca8ef5d63d479689066d2ac9b9fd18c667073ab",
+            "typology": "sweep_unit"
+          },
+          {
+            "instance": "gasless_sweep_00048",
+            "actor": "act_8453_400519",
+            "tx": "0x11de1da8f8f25d2321c155e465e263df97466a3daec87c5bc779f2bf34ea5403",
+            "usd": 3.744177,
+            "receiver": "eip155:8453:0xc705c894293668906253ec9fde102eb81bd8d3be",
+            "typology": "gasless_sweep"
+          },
+          {
+            "instance": "sweep_unit_00014",
+            "actor": "act_8453_400478",
+            "tx": "0x41734f54e4ebe67f702668539a81a52e656c85f5d72c9ad9106c2c3f3e886b73",
+            "usd": 196.893338,
+            "receiver": "eip155:8453:0x6d5bd1e05869088f37775fe3bb2165d45f6088bf",
+            "typology": "sweep_unit"
+          },
+          {
+            "instance": "sweep_unit_00040",
+            "actor": "act_8453_401452",
+            "tx": "0xda0af14eb7b33c63f623436838cfe8ff0fa681c688ef514791edeefa8b824776",
+            "usd": 0.295494,
+            "receiver": "eip155:8453:0x4b53c8a439fe1fad71447da9e7b7b6a2963cafc0",
+            "typology": "sweep_unit"
+          },
+          {
+            "instance": "sweep_unit_00001",
+            "actor": "act_8453_400114",
+            "tx": "0x7159272039ad07fd4ace6426652fe2ad3c01eebf35b47e55ed5de5427f947f7e",
+            "usd": 0.270095,
+            "receiver": "eip155:8453:0x749942b69e34b5ce6faccd37e28971e16844f26f",
+            "typology": "sweep_unit"
+          },
+          {
+            "instance": "gasless_sweep_00049",
+            "actor": "act_8453_400458",
+            "tx": "0xede8b650cc9bde2ce4d89acfeea1df5da799a9f24200c08dad2a340e6f187eb1",
+            "usd": 0.090326,
+            "receiver": "eip155:8453:0x20f162deb5b4ebb776e4b18457c10c1b4c3ba8ed",
+            "typology": "gasless_sweep"
+          },
+          {
+            "instance": "sweep_unit_00036",
+            "actor": "act_8453_401742",
+            "tx": "0x0c4099598ea403bac5d6a755f4bc5309b936a4429aec56ac5936f7527b044601",
+            "usd": 0.53504,
+            "receiver": "eip155:8453:0x4b26bf5368b97012a3ca31a14d74af398441ebde",
+            "typology": "sweep_unit"
+          },
+          {
+            "instance": "gasless_sweep_00041",
+            "actor": "act_8453_400165",
+            "tx": "0x52d094d4360b28f17c37647eb6f758832fb4403226e619b16ed1ffd1e8c3acb5",
+            "usd": 0.102826,
+            "receiver": "eip155:8453:0x453f6e561f02ffc9aa4da33e3a69e3e58df5bdcd",
+            "typology": "gasless_sweep"
+          },
+          {
+            "instance": "sweep_unit_00032",
+            "actor": "act_8453_401150",
+            "tx": "0x101d162692a208bee92dcfef5afce1be2e6c1140a86340178c3a04bb91072b63",
+            "usd": 23,
+            "receiver": "eip155:8453:0xa998415823cb728240c02dfbcdf1decd76d959bd",
+            "typology": "sweep_unit"
+          },
+          {
+            "instance": "sweep_unit_00006",
+            "actor": "act_8453_400406",
+            "tx": "0xfb5f64a572ef6def02ccf4bfc41ed55887a869c175c5a648d373902c4fc0401b",
+            "usd": 0.02088,
+            "receiver": "eip155:8453:0x8250d1c163ea5ece381dc6ef5d18d8894e8ae0d3",
+            "typology": "sweep_unit"
+          },
+          {
+            "instance": "sweep_unit_00020",
+            "actor": "act_8453_400782",
+            "tx": "0xdf150d1c85e59f0718f8d7674127839527e10fdef255ca813c7e954e725114c6",
+            "usd": 0.065352,
+            "receiver": "eip155:8453:0xa618786b41c586c4747ce0f490be4606dc54826b",
+            "typology": "sweep_unit"
+          }
+        ],
+        "miss": [
+          {
+            "instance": "gasless_sweep_00050",
+            "typology": "gasless_sweep"
+          }
+        ],
+        "false_alarm": [
+          {
+            "instance": "own_cashout_00069",
+            "typology": "own_cashout",
+            "actor": "act_8453_400594",
+            "tx": "0xa2d2944269f520ae3ec6e50dee7ab75cf8d3ee3613436f2aa2a9b609022a6f32",
+            "usd": 0.139373,
+            "receiver": "eip155:8453:0x3be30ca03759a36ff46f9c8a8240760c912d1810"
+          },
+          {
+            "instance": "own_cashout_00069",
+            "typology": "own_cashout",
+            "actor": "act_8453_401614",
+            "tx": "0xbc6bc437e507be481aed220bf717aa6771cac2d715ce11c4199a6a1945e74666",
+            "usd": 8.534023,
+            "receiver": "eip155:8453:0x3be30ca03759a36ff46f9c8a8240760c912d1810"
+          },
+          {
+            "instance": "own_cashout_00069",
+            "typology": "own_cashout",
+            "actor": "act_8453_401313",
+            "tx": "0x7203fe98c4338b1251f257d9e27c12fc8869794480f0e240b81bc8407bd1fee5",
+            "usd": 6.614751,
+            "receiver": "eip155:8453:0x3be30ca03759a36ff46f9c8a8240760c912d1810"
+          },
+          {
+            "instance": "own_cashout_00069",
+            "typology": "own_cashout",
+            "actor": "act_8453_401401",
+            "tx": "0xd7de7dca66dd5f0203c75950e5bccdddd935932ec672041d605dbf402a4340ff",
+            "usd": 0.815836,
+            "receiver": "eip155:8453:0x3be30ca03759a36ff46f9c8a8240760c912d1810"
+          },
+          {
+            "instance": "own_cashout_00069",
+            "typology": "own_cashout",
+            "actor": "act_8453_401006",
+            "tx": "0xe35b97c893193c2dcd7ebba46cf3bf1e4c89950cccd231057b67b49585bbcf35",
+            "usd": 0.178908,
+            "receiver": "eip155:8453:0x3be30ca03759a36ff46f9c8a8240760c912d1810"
+          },
+          {
+            "instance": "own_cashout_00069",
+            "typology": "own_cashout",
+            "actor": "act_8453_400616",
+            "tx": "0x0d5269ba176b495c4de60b74c3ca6d4b4df3966d34e49161fb3f880c547b6f38",
+            "usd": 411.884951,
+            "receiver": "eip155:8453:0x3be30ca03759a36ff46f9c8a8240760c912d1810"
+          },
+          {
+            "instance": "own_cashout_00069",
+            "typology": "own_cashout",
+            "actor": "act_8453_401395",
+            "tx": "0x117d9092aa32705f6946d9b0b5f3ba7870a3167768ec3dbf47d850b6347bd66d",
+            "usd": 0.127863,
+            "receiver": "eip155:8453:0x3be30ca03759a36ff46f9c8a8240760c912d1810"
+          },
+          {
+            "instance": "own_cashout_00069",
+            "typology": "own_cashout",
+            "actor": "act_8453_401454",
+            "tx": "0xf2a6fbfb4a1e44c6cb084884896a89511877658ee9b6c7a88dc41ca3a151f985",
+            "usd": 0.155437,
+            "receiver": "eip155:8453:0x3be30ca03759a36ff46f9c8a8240760c912d1810"
+          },
+          {
+            "instance": null,
+            "typology": "x402_micro",
+            "actor": "act_8453_400564",
+            "tx": "0xebfe86664ffd947129fa57751a8e4996ba7034c04c2c2e21f35f4ab07b11c30d",
+            "usd": 0.086237,
+            "receiver": "eip155:8453:0x3a4682d02d7864523423d54b947389d366638f02"
+          },
+          {
+            "instance": null,
+            "typology": "x402_micro",
+            "actor": "act_8453_400772",
+            "tx": "0x8768ce00d15471f7478a51995d349530754882aa632e4c51bb31d7160629b53c",
+            "usd": 0.081053,
+            "receiver": "eip155:8453:0xa665995786bcf37e1b697b48846d69de3d3e358d"
+          },
+          {
+            "instance": "own_cashout_00073",
+            "typology": "own_cashout",
+            "actor": "act_8453_400002",
+            "tx": "0xc95f37f8779b8308e1f5c40b2953061929222fe323f71f7b28b3132eb8ba411c",
+            "usd": 18.971955,
+            "receiver": "eip155:8453:0x781d170be3cf3c547af43b888eaf934ebab51125"
+          },
+          {
+            "instance": "own_cashout_00073",
+            "typology": "own_cashout",
+            "actor": "act_8453_400945",
+            "tx": "0xbd302aa8c8a9f5f5ac71e58f86af0fcf4222cb9759eac9a35b606d1a57d6c46c",
+            "usd": 466.098849,
+            "receiver": "eip155:8453:0x781d170be3cf3c547af43b888eaf934ebab51125"
+          },
+          {
+            "instance": "own_cashout_00073",
+            "typology": "own_cashout",
+            "actor": "act_8453_400641",
+            "tx": "0x5844267fd751c00d98ececae224f3349b9c294fbac11f2c19a78a0b6d7985368",
+            "usd": 0.33774,
+            "receiver": "eip155:8453:0x781d170be3cf3c547af43b888eaf934ebab51125"
+          },
+          {
+            "instance": "own_cashout_00073",
+            "typology": "own_cashout",
+            "actor": "act_8453_400991",
+            "tx": "0x9093a13e7e40bf4b69c83f3ab977a01b35a982b593b74e6d094d4da469de7f57",
+            "usd": 6.569924,
+            "receiver": "eip155:8453:0x781d170be3cf3c547af43b888eaf934ebab51125"
+          },
+          {
+            "instance": "own_cashout_00073",
+            "typology": "own_cashout",
+            "actor": "act_8453_400341",
+            "tx": "0x8a22ceb08ad686cfb247ed418bdcbccff756718d19066c65afa9f022834d8792",
+            "usd": 0.56299,
+            "receiver": "eip155:8453:0x781d170be3cf3c547af43b888eaf934ebab51125"
+          },
+          {
+            "instance": null,
+            "typology": "x402_micro",
+            "actor": "act_8453_401274",
+            "tx": "0x411afefa699edbc7a3cecd29986ac849118c7043b9ab7e94a795d62fb6c369d0",
+            "usd": 0.035874,
+            "receiver": "eip155:8453:0x7e0891de6b0001ca248f2ebfb36e721f9a17403f"
+          },
+          {
+            "instance": null,
+            "typology": "x402_micro",
+            "actor": "act_8453_400058",
+            "tx": "0x2480849a8a98495bf0c34d35b75c058ba4af2401af3e5c04e5458cb0c4f65806",
+            "usd": 0.02225,
+            "receiver": "eip155:8453:0x899c3ee91ee62506642ea7573acfccd00ef06305"
+          },
+          {
+            "instance": "own_cashout_00071",
+            "typology": "own_cashout",
+            "actor": "act_8453_401796",
+            "tx": "0x2065f5c48cb666e17847020e461c0b7979f34597a55ef8ac566d312f0292cc2f",
+            "usd": 0.186249,
+            "receiver": "eip155:8453:0xbd6d57301fab6423cf0c33b068a527b8b7235b57"
+          },
+          {
+            "instance": "own_cashout_00074",
+            "typology": "own_cashout",
+            "actor": "act_8453_401695",
+            "tx": "0xc1ff51cba458658a88c633094824e2b99a6c215e13767e8f8bbc18a5b106aa10",
+            "usd": 0.727209,
+            "receiver": "eip155:8453:0x864266f9f97bd623b247d1faef3f83f17d21ab94"
+          },
+          {
+            "instance": "own_cashout_00074",
+            "typology": "own_cashout",
+            "actor": "act_8453_401827",
+            "tx": "0x96ba896ad6a762f3f083fce49fbadddd89fc96f77cdf07d8d570a37ea14838c8",
+            "usd": 0.413952,
+            "receiver": "eip155:8453:0x864266f9f97bd623b247d1faef3f83f17d21ab94"
+          },
+          {
+            "instance": "own_cashout_00074",
+            "typology": "own_cashout",
+            "actor": "act_8453_400180",
+            "tx": "0xc674ae93d8e4a0e1be1cecdceacfdcfdd7e5587f0432715c667f533952ed9ec6",
+            "usd": 0.354773,
+            "receiver": "eip155:8453:0x864266f9f97bd623b247d1faef3f83f17d21ab94"
+          },
+          {
+            "instance": "own_cashout_00074",
+            "typology": "own_cashout",
+            "actor": "act_8453_401508",
+            "tx": "0xbb01339f6dfee44659f39b6e06a77272e6e6ed9f6bd4eec45c1c13d5da62bd9c",
+            "usd": 5.939106,
+            "receiver": "eip155:8453:0x864266f9f97bd623b247d1faef3f83f17d21ab94"
+          },
+          {
+            "instance": "own_cashout_00071",
+            "typology": "own_cashout",
+            "actor": "act_8453_401993",
+            "tx": "0x7314604ee26a6978c588bde84d88a81fb6080518e54cfc35199a62328b2b2cb3",
+            "usd": 0.232929,
+            "receiver": "eip155:8453:0xbd6d57301fab6423cf0c33b068a527b8b7235b57"
+          },
+          {
+            "instance": "own_cashout_00071",
+            "typology": "own_cashout",
+            "actor": "act_8453_401399",
+            "tx": "0x5eb52c68254eab2b9595a9a9732a2969867cd359abcd4efea5a23469a81f40f4",
+            "usd": 1.329574,
+            "receiver": "eip155:8453:0xbd6d57301fab6423cf0c33b068a527b8b7235b57"
+          },
+          {
+            "instance": "own_cashout_00071",
+            "typology": "own_cashout",
+            "actor": "act_8453_401868",
+            "tx": "0x5d3e0565cb0987b48be972591af1cecf26865162ac82abc8c15b3692c7e869cb",
+            "usd": 250,
+            "receiver": "eip155:8453:0xbd6d57301fab6423cf0c33b068a527b8b7235b57"
+          },
+          {
+            "instance": "own_cashout_00074",
+            "typology": "own_cashout",
+            "actor": "act_8453_400209",
+            "tx": "0x23a6309e5663eb39ea2dcc4ba5142824f796b453b05a3ee1214f6c784331181b",
+            "usd": 0.676882,
+            "receiver": "eip155:8453:0x864266f9f97bd623b247d1faef3f83f17d21ab94"
+          },
+          {
+            "instance": "own_cashout_00072",
+            "typology": "own_cashout",
+            "actor": "act_8453_401448",
+            "tx": "0x5b94e65e5f11906b39fb46349679448e246a20e013b1bf908732a94bb30d65ff",
+            "usd": 3.248976,
+            "receiver": "eip155:8453:0xd0779f1420fbd59d1074609e22db5a164ddae309"
+          },
+          {
+            "instance": "own_cashout_00072",
+            "typology": "own_cashout",
+            "actor": "act_8453_401987",
+            "tx": "0x29aa7dc6cae92211642472f04dca475e3f28849cea5a604189b00e86a3ba0ff5",
+            "usd": 34.914337,
+            "receiver": "eip155:8453:0xd0779f1420fbd59d1074609e22db5a164ddae309"
+          },
+          {
+            "instance": "own_cashout_00070",
+            "typology": "own_cashout",
+            "actor": "act_8453_401611",
+            "tx": "0x26b54f75b0e2ab0bcca05f2bd49aa5af787d0f6ee8c43b42d275de875a5bf326",
+            "usd": 0.142414,
+            "receiver": "eip155:8453:0x4cefd5ec859013a9843448a64f35f9fe1388b800"
+          },
+          {
+            "instance": "own_cashout_00074",
+            "typology": "own_cashout",
+            "actor": "act_8453_401443",
+            "tx": "0x0c50d99963a57f7b00fbf9e5c22e11ab96b681387f7c2fe587d32d5ca9b3643f",
+            "usd": 0.438703,
+            "receiver": "eip155:8453:0x864266f9f97bd623b247d1faef3f83f17d21ab94"
+          },
+          {
+            "instance": "own_cashout_00070",
+            "typology": "own_cashout",
+            "actor": "act_8453_400930",
+            "tx": "0xca3d7aebc9ea00823c792f83e973d4eb14de22b96c96f37fac49a0f4fcb47cd9",
+            "usd": 0.519561,
+            "receiver": "eip155:8453:0x4cefd5ec859013a9843448a64f35f9fe1388b800"
+          },
+          {
+            "instance": "own_cashout_00074",
+            "typology": "own_cashout",
+            "actor": "act_8453_401172",
+            "tx": "0xd5e0de20d80239ff7f6ba8a1b8dbdb09ead4c7f0b845a172607f65c4991ef59c",
+            "usd": 1.014566,
+            "receiver": "eip155:8453:0x864266f9f97bd623b247d1faef3f83f17d21ab94"
+          },
+          {
+            "instance": "own_cashout_00072",
+            "typology": "own_cashout",
+            "actor": "act_8453_401122",
+            "tx": "0x84bc8fafe61f5b5254583991941fa08d09b02c217991c181377000270c3215f3",
+            "usd": 0.776446,
+            "receiver": "eip155:8453:0xd0779f1420fbd59d1074609e22db5a164ddae309"
+          },
+          {
+            "instance": "own_cashout_00071",
+            "typology": "own_cashout",
+            "actor": "act_8453_400591",
+            "tx": "0x11fbfa4d6e1cfd63f478e260b5fe9efbb91862f4a05a5236cde156384b3b6cab",
+            "usd": 0.176704,
+            "receiver": "eip155:8453:0xbd6d57301fab6423cf0c33b068a527b8b7235b57"
+          },
+          {
+            "instance": "own_cashout_00071",
+            "typology": "own_cashout",
+            "actor": "act_8453_400315",
+            "tx": "0x8ce4f6b648a94ae5dee154a349ca572fd9e65c52304525ecac90b329716de5bd",
+            "usd": 2.75181,
+            "receiver": "eip155:8453:0xbd6d57301fab6423cf0c33b068a527b8b7235b57"
+          },
+          {
+            "instance": "own_cashout_00072",
+            "typology": "own_cashout",
+            "actor": "act_8453_400954",
+            "tx": "0xf6840979c2594cb995b6b8fb5959b195036d9ac850aea1f3acac83fd844e5466",
+            "usd": 0.437021,
+            "receiver": "eip155:8453:0xd0779f1420fbd59d1074609e22db5a164ddae309"
+          },
+          {
+            "instance": "own_cashout_00072",
+            "typology": "own_cashout",
+            "actor": "act_8453_401603",
+            "tx": "0xec657326a19f93725788d71165f7fb03c86c1eed2a2d1bc7662b933de24c6811",
+            "usd": 9.434716,
+            "receiver": "eip155:8453:0xd0779f1420fbd59d1074609e22db5a164ddae309"
+          },
+          {
+            "instance": "own_cashout_00070",
+            "typology": "own_cashout",
+            "actor": "act_8453_400738",
+            "tx": "0x641e73f2012549030315dc8547ef17e72fce65a4829de55499736928d153e42d",
+            "usd": 0.426384,
+            "receiver": "eip155:8453:0x4cefd5ec859013a9843448a64f35f9fe1388b800"
+          },
+          {
+            "instance": null,
+            "typology": "x402_micro",
+            "actor": "act_8453_400022",
+            "tx": "0xc0e267ab4783d6fd86ce19e06486dbb23b3071a89172e48c9750629596182dc5",
+            "usd": 0.68434,
+            "receiver": "eip155:8453:0x0b27e8f7e91318a797496a5ebc605b41f94889bb"
+          },
+          {
+            "instance": null,
+            "typology": "x402_micro",
+            "actor": "act_8453_400283",
+            "tx": "0x3afd7b9b23b91924243c5891a9b49d2ead9608448fe3bc9eff3e11317e1e8a80",
+            "usd": 0.591315,
+            "receiver": "eip155:8453:0x2ea0f5502452ac757b77cf105d2b1adabcf7943a"
+          },
+          {
+            "instance": "own_cashout_00070",
+            "typology": "own_cashout",
+            "actor": "act_8453_401708",
+            "tx": "0x54d687d5f631726636e30b48a36a9f11d2101a47d85aab132603603bfd0e27c2",
+            "usd": 0.23836,
+            "receiver": "eip155:8453:0x4cefd5ec859013a9843448a64f35f9fe1388b800"
+          },
+          {
+            "instance": "own_cashout_00070",
+            "typology": "own_cashout",
+            "actor": "act_8453_400188",
+            "tx": "0x64fb70dc5c1285772c24a95f526d9a357feef99e08effe10cd79c72025b6ef06",
+            "usd": 0.082836,
+            "receiver": "eip155:8453:0x4cefd5ec859013a9843448a64f35f9fe1388b800"
+          },
+          {
+            "instance": "own_cashout_00070",
+            "typology": "own_cashout",
+            "actor": "act_8453_400847",
+            "tx": "0x5a50417d7b44cb2574f5fd051af1177b0932442a1cbde09820a791ce036096d9",
+            "usd": 0.359246,
+            "receiver": "eip155:8453:0x4cefd5ec859013a9843448a64f35f9fe1388b800"
+          },
+          {
+            "instance": null,
+            "typology": "x402_micro",
+            "actor": "act_8453_400299",
+            "tx": "0x36d0a31be1a7287ab850d535b6a7fe3c5b2bd0ed8947420bb68f1e319da24f4f",
+            "usd": 0.049323,
+            "receiver": "eip155:8453:0x4c931851944ccbb5863a718f9815ba6d92958c84"
+          },
+          {
+            "instance": "own_cashout_00070",
+            "typology": "own_cashout",
+            "actor": "act_8453_401153",
+            "tx": "0x32c333f492184bb850164407b3e34d5876b14ced1b27a49c41883629293551ea",
+            "usd": 27,
+            "receiver": "eip155:8453:0x4cefd5ec859013a9843448a64f35f9fe1388b800"
+          },
+          {
+            "instance": "own_cashout_00070",
+            "typology": "own_cashout",
+            "actor": "act_8453_400186",
+            "tx": "0x2b64a861850d9088ff36711030c5147abd23ad00b6dd600ce71412b0a9b420b6",
+            "usd": 0.279892,
+            "receiver": "eip155:8453:0x4cefd5ec859013a9843448a64f35f9fe1388b800"
+          },
+          {
+            "instance": "own_cashout_00070",
+            "typology": "own_cashout",
+            "actor": "act_8453_401303",
+            "tx": "0x15b183504748de6909fd53a42666a25b1f91be1b4f19201db3dbb19fe64edfeb",
+            "usd": 0.420561,
+            "receiver": "eip155:8453:0x4cefd5ec859013a9843448a64f35f9fe1388b800"
+          },
+          {
+            "instance": "own_cashout_00070",
+            "typology": "own_cashout",
+            "actor": "act_8453_400937",
+            "tx": "0x89e2aacdf143bf6969d269e3d6d49dea730e95ba86c0538e652a73403eb2d788",
+            "usd": 0.468372,
+            "receiver": "eip155:8453:0x4cefd5ec859013a9843448a64f35f9fe1388b800"
+          }
+        ],
+        "unexpected_catch": [
+          {
+            "instance": "sweep_campaign_00065",
+            "typology": "sweep_campaign",
+            "actor": "act_8453_401532",
+            "tx": "0x63dacc173099a57e027b6aeb146656689769a1da774928d571303706ac74541e",
+            "usd": 0.09183,
+            "receiver": "eip155:8453:0x7a630f608b9c877b74df99eecd87d1eb7842e545"
+          },
+          {
+            "instance": "sweep_campaign_00062",
+            "typology": "sweep_campaign",
+            "actor": "act_8453_401030",
+            "tx": "0x0f4bddf986fa5eb984ae3e9dd59ff807285b2727987bdc23ca41222c6f184170",
+            "usd": 1.254554,
+            "receiver": "eip155:8453:0x5ceb184a728a21ca46994b72122211cf8fd54e61"
+          },
+          {
+            "instance": "sweep_campaign_00061",
+            "typology": "sweep_campaign",
+            "actor": "act_8453_401162",
+            "tx": "0x494cb47463d801a581c104f702f400bfe3183ff39ad02112169393f929c423ba",
+            "usd": 0.135736,
+            "receiver": "eip155:8453:0xa0aa483afe378eb927a4126aa36a6db19efc1880"
+          },
+          {
+            "instance": "drain_00093",
+            "typology": "drain",
+            "actor": "act_8453_401385",
+            "tx": "0xca14fc87d0bac5a7e29290feb36963a36303ea1b8ef57b6242d81b5a1bb31de6",
+            "usd": 446.724511,
+            "receiver": "eip155:8453:0xd37c5b0e0588364ff030d1891970920cc4f42090"
+          },
+          {
+            "instance": "sweep_campaign_00064",
+            "typology": "sweep_campaign",
+            "actor": "act_8453_401814",
+            "tx": "0x1df7e0d0ffb7e912a1921ef2ffee28414020f3517ce8ff13e836012e1a491586",
+            "usd": 0.423459,
+            "receiver": "eip155:8453:0xcd02bb0b38ba0df4582fbb92fd9728efb69e8915"
+          },
+          {
+            "instance": "drain_00110",
+            "typology": "drain",
+            "actor": "act_8453_401440",
+            "tx": "0xa3411baf8f8a499819c2a771b21de49336f7a94ae258e3b997e3f11b2d4e62a8",
+            "usd": 359.747302,
+            "receiver": "eip155:8453:0xb7e882a1d8457a8012ffab149b5311910557b144"
+          },
+          {
+            "instance": "drain_00092",
+            "typology": "drain",
+            "actor": "act_8453_400878",
+            "tx": "0x902af1cea9874359b8e9eb47bc01cb6dd93d4cb1d03ac87664a7d6adc40ec820",
+            "usd": 493.120344,
+            "receiver": "eip155:8453:0x103fc1ac0ad4eee9c8d097a910f636708f36e1a4"
+          },
+          {
+            "instance": "sweep_campaign_00068",
+            "typology": "sweep_campaign",
+            "actor": "act_8453_401568",
+            "tx": "0x06b618f05aa4444791fe3d6b39e93919f90d857e9c144a8ebc9c6ab3124d2ec6",
+            "usd": 0.048955,
+            "receiver": "eip155:8453:0x050717f1187921d9a0037794ec07cfdef304c784"
+          },
+          {
+            "instance": "sweep_campaign_00066",
+            "typology": "sweep_campaign",
+            "actor": "act_8453_401298",
+            "tx": "0x122e334f02f16ba575eb6577c65c7ffa82a49a40732f234bb7b15e273c4edf50",
+            "usd": 7.28317,
+            "receiver": "eip155:8453:0x64c02fcb091b6b5ce9272a1add88dcef2400c3a5"
+          },
+          {
+            "instance": "sweep_campaign_00067",
+            "typology": "sweep_campaign",
+            "actor": "act_8453_400482",
+            "tx": "0x36b6442e5397d3c81654b49069f27e3af4dc13d6fb37277d724d04af879a76b1",
+            "usd": 0.132359,
+            "receiver": "eip155:8453:0x6063d1bd8fcb166d7156614a2317aef371260fd8"
+          },
+          {
+            "instance": "sweep_campaign_00063",
+            "typology": "sweep_campaign",
+            "actor": "act_8453_400023",
+            "tx": "0x912f9ab71fc9501e4fc1f34cc686e4ceb4b42e87e3a63105824ea55820ecf3fa",
+            "usd": 73.367896,
+            "receiver": "eip155:8453:0x3885f0c0a4f375395870b0a7c89b986c08d36612"
+          },
+          {
+            "instance": "drain_small_00118",
+            "typology": "drain_small",
+            "actor": "act_8453_400393",
+            "tx": "0xfb904dda066b4c8cd6c28dedb00985ab06cc03cde5de09921943e1c3e1c6f385",
+            "usd": 31.880183,
+            "receiver": "eip155:8453:0xd2687c4651c9d7d68823006374c29bc6e185112c"
+          },
+          {
+            "instance": "drain_00098",
+            "typology": "drain",
+            "actor": "act_8453_401682",
+            "tx": "0xa34dce4bd408f59abe0317916d2eb588dd632beeab68c2c0311be8eb7aece91b",
+            "usd": 515.911785,
+            "receiver": "eip155:8453:0x8960ea78873b1bcbf4851f44cfc66b16b0ae6547"
+          },
+          {
+            "instance": "drain_00108",
+            "typology": "drain",
+            "actor": "act_8453_400021",
+            "tx": "0x3a4efc67ddb24f510ede72d27be68b2c12436a1210ffb3a7977c71906d86a590",
+            "usd": 420.805678,
+            "receiver": "eip155:8453:0x062e7f3b84df8143642a6d7642e0ea2caeadbba4"
+          },
+          {
+            "instance": "drain_00095",
+            "typology": "drain",
+            "actor": "act_8453_401988",
+            "tx": "0xc6420eb9b4b6435afd39a5c3dd497f86721e4417c471a3bfa89887290fb7936d",
+            "usd": 358.909613,
+            "receiver": "eip155:8453:0x09107e5f5d0a99c840a1c39fe263f29acd995f48"
+          },
+          {
+            "instance": "drain_00109",
+            "typology": "drain",
+            "actor": "act_8453_400377",
+            "tx": "0xfe784c1ecf93c8818ddf545ff4677719d99ae0b09ef58d0015a47a292e06e7fb",
+            "usd": 428.644031,
+            "receiver": "eip155:8453:0x1eacddba2eba9d36a6b108a66c4aef476b6cb9da"
+          },
+          {
+            "instance": "drain_small_00115",
+            "typology": "drain_small",
+            "actor": "act_8453_400875",
+            "tx": "0x6dd799f36ba95ff7137630b6204df94d971c9f154ef307e7cc3169a11a48205f",
+            "usd": 31.9966,
+            "receiver": "eip155:8453:0xb773cbf6bea78fc9b186fc043d4e79a4b19b2207"
+          },
+          {
+            "instance": "drain_00101",
+            "typology": "drain",
+            "actor": "act_8453_400918",
+            "tx": "0xdd4c20e1f71d08b8ca38b999102fa588b90dcba38945534d413dab20d7f23487",
+            "usd": 434.632479,
+            "receiver": "eip155:8453:0x6792f37cb07f73bc98b9c740f198d83b77981c74"
+          },
+          {
+            "instance": "drain_00099",
+            "typology": "drain",
+            "actor": "act_8453_401586",
+            "tx": "0x22079f09bd63721b4bb915467408b02a494f525d6da55c4cbf46cb5e66daac23",
+            "usd": 295.739132,
+            "receiver": "eip155:8453:0x4bb08d6ec3f344e83b858c332ac4ad94ac1e3d70"
+          },
+          {
+            "instance": "drain_00091",
+            "typology": "drain",
+            "actor": "act_8453_400668",
+            "tx": "0x5393506882086d0aab959bbd968370c77c1f3d7160e768131792ef39885452b9",
+            "usd": 322.347739,
+            "receiver": "eip155:8453:0x2a91e32d4724336b6807b07bd338360456b1e512"
+          },
+          {
+            "instance": "drain_small_00120",
+            "typology": "drain_small",
+            "actor": "act_8453_401393",
+            "tx": "0x44d121fdbbd8688d54a87b3999fa33da0a6039b5369f0a2597016c250abe0e80",
+            "usd": 31.5,
+            "receiver": "eip155:8453:0xa15ef3552e38aef949a4ecd1a2e3f4f5b25cc599"
+          },
+          {
+            "instance": "drain_00103",
+            "typology": "drain",
+            "actor": "act_8453_400493",
+            "tx": "0xfa475bd666c63fb904eb147608f0ac4ecffd032a2722029707689599623881d6",
+            "usd": 290.435178,
+            "receiver": "eip155:8453:0x1d4da7d900bf00f850b931a4eea235935895b079"
+          },
+          {
+            "instance": "drain_00100",
+            "typology": "drain",
+            "actor": "act_8453_401981",
+            "tx": "0x44d9a91b2030833e5efb2f8f42d48d31a79f55db021b05ae33488273c1c68dab",
+            "usd": 414.114433,
+            "receiver": "eip155:8453:0xc756681bfe0572bca3e764213eff03a0b9b8e999"
+          },
+          {
+            "instance": "drain_00090",
+            "typology": "drain",
+            "actor": "act_8453_401347",
+            "tx": "0x1d15c69fa4cca1a75c1ab4935dbbf02b68035356643af50a0d416caa1efe45f5",
+            "usd": 468.243904,
+            "receiver": "eip155:8453:0xab9a287a8a8221d8ff019ad2b54c800c2e685f78"
+          }
+        ]
+      }
+    },
+    "sweep_collector": {
+      "kind": "sweep_collector",
+      "expected": 14,
+      "hit": 14,
+      "miss": 0,
+      "false_alarm": 0,
+      "unexpected_catch": 0,
+      "precision": 1,
+      "recall": 1,
+      "detections": 14,
+      "unexpected_catches_by_shape": {},
+      "false_alarms_by_shape": {},
+      "detail": {
+        "hit": [
+          {
+            "instance": "own_cashout_00070",
+            "receiver": "eip155:8453:0x4cefd5ec859013a9843448a64f35f9fe1388b800",
+            "wallets": 12,
+            "payers": 12,
+            "usd": 33.24,
+            "median_usd": 0.4235,
+            "typology": "own_cashout"
+          },
+          {
+            "instance": "sweep_campaign_00065",
+            "receiver": "eip155:8453:0x7a630f608b9c877b74df99eecd87d1eb7842e545",
+            "wallets": 11,
+            "payers": 11,
+            "usd": 388.32,
+            "median_usd": 0.5,
+            "typology": "sweep_campaign"
+          },
+          {
+            "instance": "own_cashout_00069",
+            "receiver": "eip155:8453:0x3be30ca03759a36ff46f9c8a8240760c912d1810",
+            "wallets": 10,
+            "payers": 10,
+            "usd": 429.45,
+            "median_usd": 0.5,
+            "typology": "own_cashout"
+          },
+          {
+            "instance": "sweep_campaign_00062",
+            "receiver": "eip155:8453:0x5ceb184a728a21ca46994b72122211cf8fd54e61",
+            "wallets": 10,
+            "payers": 10,
+            "usd": 48.46,
+            "median_usd": 1.5691,
+            "typology": "sweep_campaign"
+          },
+          {
+            "instance": "own_cashout_00074",
+            "receiver": "eip155:8453:0x864266f9f97bd623b247d1faef3f83f17d21ab94",
+            "wallets": 10,
+            "payers": 10,
+            "usd": 10.57,
+            "median_usd": 0.4263,
+            "typology": "own_cashout"
+          },
+          {
+            "instance": "sweep_campaign_00067",
+            "receiver": "eip155:8453:0x6063d1bd8fcb166d7156614a2317aef371260fd8",
+            "wallets": 9,
+            "payers": 9,
+            "usd": 454.61,
+            "median_usd": 0.4857,
+            "typology": "sweep_campaign"
+          },
+          {
+            "instance": "own_cashout_00071",
+            "receiver": "eip155:8453:0xbd6d57301fab6423cf0c33b068a527b8b7235b57",
+            "wallets": 9,
+            "payers": 9,
+            "usd": 286.48,
+            "median_usd": 2.7518,
+            "typology": "own_cashout"
+          },
+          {
+            "instance": "sweep_campaign_00068",
+            "receiver": "eip155:8453:0x050717f1187921d9a0037794ec07cfdef304c784",
+            "wallets": 8,
+            "payers": 8,
+            "usd": 2.21,
+            "median_usd": 0.2541,
+            "typology": "sweep_campaign"
+          },
+          {
+            "instance": "sweep_campaign_00066",
+            "receiver": "eip155:8453:0x64c02fcb091b6b5ce9272a1add88dcef2400c3a5",
+            "wallets": 8,
+            "payers": 8,
+            "usd": 25.23,
+            "median_usd": 0.526,
+            "typology": "sweep_campaign"
+          },
+          {
+            "instance": "sweep_campaign_00061",
+            "receiver": "eip155:8453:0xa0aa483afe378eb927a4126aa36a6db19efc1880",
+            "wallets": 8,
+            "payers": 8,
+            "usd": 223.48,
+            "median_usd": 0.5022,
+            "typology": "sweep_campaign"
+          },
+          {
+            "instance": "sweep_campaign_00064",
+            "receiver": "eip155:8453:0xcd02bb0b38ba0df4582fbb92fd9728efb69e8915",
+            "wallets": 8,
+            "payers": 8,
+            "usd": 26.36,
+            "median_usd": 0.5929,
+            "typology": "sweep_campaign"
+          },
+          {
+            "instance": "sweep_campaign_00063",
+            "receiver": "eip155:8453:0x3885f0c0a4f375395870b0a7c89b986c08d36612",
+            "wallets": 7,
+            "payers": 7,
+            "usd": 123.09,
+            "median_usd": 3.2,
+            "typology": "sweep_campaign"
+          },
+          {
+            "instance": "own_cashout_00073",
+            "receiver": "eip155:8453:0x781d170be3cf3c547af43b888eaf934ebab51125",
+            "wallets": 7,
+            "payers": 7,
+            "usd": 493.74,
+            "median_usd": 0.6,
+            "typology": "own_cashout"
+          },
+          {
+            "instance": "own_cashout_00072",
+            "receiver": "eip155:8453:0xd0779f1420fbd59d1074609e22db5a164ddae309",
+            "wallets": 7,
+            "payers": 7,
+            "usd": 115.16,
+            "median_usd": 9.4347,
+            "typology": "own_cashout"
+          }
+        ],
+        "miss": [],
+        "false_alarm": [],
+        "unexpected_catch": []
+      }
+    },
+    "layering_cycle": {
+      "kind": "cycle",
+      "expected": 0,
+      "hit": 0,
+      "miss": 0,
+      "false_alarm": 0,
+      "unexpected_catch": 0,
+      "precision": null,
+      "recall": null,
+      "detections": 0,
+      "unexpected_catches_by_shape": {},
+      "false_alarms_by_shape": {},
+      "detail": {
+        "hit": [],
+        "miss": [],
+        "false_alarm": [],
+        "unexpected_catch": []
+      }
+    },
+    "layering_cycle_wide": {
+      "kind": "cycle",
+      "expected": 0,
+      "hit": 0,
+      "miss": 0,
+      "false_alarm": 0,
+      "unexpected_catch": 0,
+      "precision": null,
+      "recall": null,
+      "detections": 0,
+      "unexpected_catches_by_shape": {},
+      "false_alarms_by_shape": {},
+      "detail": {
+        "hit": [],
+        "miss": [],
+        "false_alarm": [],
+        "unexpected_catch": []
+      }
+    },
+    "layering_scatter_gather": {
+      "kind": "scatter_gather",
+      "expected": 0,
+      "hit": 0,
+      "miss": 0,
+      "false_alarm": 0,
+      "unexpected_catch": 0,
+      "precision": null,
+      "recall": null,
+      "detections": 0,
+      "unexpected_catches_by_shape": {},
+      "false_alarms_by_shape": {},
+      "detail": {
+        "hit": [],
+        "miss": [],
+        "false_alarm": [],
+        "unexpected_catch": []
+      }
+    },
+    "layering_gather_scatter": {
+      "kind": "gather_scatter",
+      "expected": 0,
+      "hit": 0,
+      "miss": 0,
+      "false_alarm": 0,
+      "unexpected_catch": 0,
+      "precision": null,
+      "recall": null,
+      "detections": 0,
+      "unexpected_catches_by_shape": {},
+      "false_alarms_by_shape": {},
+      "detail": {
+        "hit": [],
+        "miss": [],
+        "false_alarm": [],
+        "unexpected_catch": []
+      }
+    },
+    "layering_fan_in_same_amount": {
+      "kind": "fan_in",
+      "expected": 0,
+      "hit": 0,
+      "miss": 0,
+      "false_alarm": 0,
+      "unexpected_catch": 0,
+      "precision": null,
+      "recall": null,
+      "detections": 0,
+      "unexpected_catches_by_shape": {},
+      "false_alarms_by_shape": {},
+      "detail": {
+        "hit": [],
+        "miss": [],
+        "false_alarm": [],
+        "unexpected_catch": []
+      }
+    },
+    "layering_fan_out_same_amount": {
+      "kind": "fan_out",
+      "expected": 0,
+      "hit": 0,
+      "miss": 0,
+      "false_alarm": 0,
+      "unexpected_catch": 0,
+      "precision": null,
+      "recall": null,
+      "detections": 0,
+      "unexpected_catches_by_shape": {},
+      "false_alarms_by_shape": {},
+      "detail": {
+        "hit": [],
+        "miss": [],
+        "false_alarm": [],
+        "unexpected_catch": []
+      }
+    }
+  },
+  "layering": {
+    "edges": 0,
+    "load_ms": 163,
+    "ms": {
+      "cycle": 0,
+      "cycle_wide": 0,
+      "scatter_gather": 0,
+      "gather_scatter": 0,
+      "fan_in_same_amount": 0,
+      "fan_out_same_amount": 0
+    }
+  },
+  "poisoning": {
+    "cases": 12,
+    "agree": 12,
+    "detail": [
+      {
+        "case": "Cyrillic С in USDС normalises to USDC",
+        "ok": true
+      },
+      {
+        "case": "zero-width space inside U​SDC is removed",
+        "ok": true
+      },
+      {
+        "case": "lower case usdc",
+        "ok": true
+      },
+      {
+        "case": "punctuation USD-C",
+        "ok": true
+      },
+      {
+        "case": "Greek Ε in ΕURC",
+        "ok": true
+      },
+      {
+        "case": "combining acute on U is stripped",
+        "ok": true
+      },
+      {
+        "case": "a real symbol is unchanged",
+        "ok": true
+      },
+      {
+        "case": "look-alike by first 4 + last 4 names the payee",
+        "ok": true
+      },
+      {
+        "case": "the payee known longest is preferred among same-shape payees",
+        "ok": true
+      },
+      {
+        "case": "last 4 only is reported as the weaker match",
+        "ok": true
+      },
+      {
+        "case": "an unrelated address matches nothing",
+        "ok": true
+      },
+      {
+        "case": "a payee is not its own look-alike",
+        "ok": true
+      }
+    ],
+    "end_to_end": {
+      "wallets": 300,
+      "planted": 151,
+      "losses_expected": 151,
+      "losses_found": 151,
+      "false_losses": 0,
+      "missed": 0,
+      "detail": []
+    }
+  },
+  "typologies": {
+    "sweep_unit": {
+      "instances": 40,
+      "suspicious": true,
+      "expected_flags": [
+        "swept_to_unit"
+      ],
+      "hit": 40,
+      "miss": 0,
+      "flagged_unexpectedly": 0,
+      "note": "the wallet's whole balance, to the last unit, in its own transaction, to an address it never paid; then silence"
+    },
+    "gasless_sweep": {
+      "instances": 20,
+      "suspicious": true,
+      "expected_flags": [
+        "swept_to_unit"
+      ],
+      "hit": 19,
+      "miss": 1,
+      "flagged_unexpectedly": 0,
+      "note": "the wallet's whole balance, to the last unit, by a signed transfer landed by a third party, to an address that is no seller; then silence"
+    },
+    "sweep_campaign": {
+      "instances": 8,
+      "suspicious": true,
+      "expected_flags": [
+        "sweep_collector"
+      ],
+      "hit": 8,
+      "miss": 0,
+      "flagged_unexpectedly": 0,
+      "note": "one address takes the whole balance of several wallets, each once (the first takes are round figures that leave a few cents, the rest go to the last unit); the wallets fall silent"
+    },
+    "own_cashout": {
+      "instances": 6,
+      "suspicious": false,
+      "expected_flags": [
+        "sweep_collector"
+      ],
+      "hit": 6,
+      "miss": 0,
+      "flagged_unexpectedly": 0,
+      "note": "an operator moves its own wallets' balances to one address of its own: the same shape as a sweep campaign, and no harm"
+    },
+    "one_time_fee": {
+      "instances": 6,
+      "suspicious": false,
+      "expected_flags": [],
+      "hit": 0,
+      "miss": 0,
+      "flagged_unexpectedly": 0,
+      "note": "many wallets pay one address the same fee once and most stop afterwards; the amounts are all alike, so it is not a sweep"
+    },
+    "bridge_exit": {
+      "instances": 4,
+      "suspicious": false,
+      "expected_flags": [],
+      "hit": 0,
+      "miss": 0,
+      "flagged_unexpectedly": 0,
+      "note": "wallets send their whole balance out through one bridge contract and stop on this chain: an own move; the receiver is a contract"
+    },
+    "seller_stopped_buyers": {
+      "instances": 4,
+      "suspicious": false,
+      "expected_flags": [],
+      "hit": 0,
+      "miss": 0,
+      "flagged_unexpectedly": 0,
+      "note": "a seller with a price list; three in ten of its buyers buy once and stop, the others come back"
+    },
+    "drain": {
+      "instances": 25,
+      "suspicious": true,
+      "expected_flags": [
+        "drain_pattern"
+      ],
+      "hit": 25,
+      "miss": 0,
+      "flagged_unexpectedly": 0,
+      "note": "a sudden payment far above the wallet's history, to a stranger"
+    },
+    "drain_small": {
+      "instances": 10,
+      "suspicious": true,
+      "expected_flags": [],
+      "hit": 0,
+      "miss": 0,
+      "flagged_unexpectedly": 0,
+      "note": "a drain below the $250 floor; by design not flagged"
+    },
+    "drain_known_payee": {
+      "instances": 10,
+      "suspicious": true,
+      "expected_flags": [],
+      "hit": 0,
+      "miss": 0,
+      "flagged_unexpectedly": 0,
+      "note": "a drain to an address the wallet had paid before; the rule requires a stranger"
+    },
+    "routing_hop_large": {
+      "instances": 15,
+      "suspicious": false,
+      "expected_flags": [],
+      "hit": 0,
+      "miss": 0,
+      "flagged_unexpectedly": 0,
+      "note": "$2300 in and out in one transaction; excluded from spending by the pass-through rule, so no drain flag"
+    },
+    "retry_storm": {
+      "instances": 15,
+      "suspicious": true,
+      "expected_flags": [
+        "retry_storm"
+      ],
+      "hit": 15,
+      "miss": 0,
+      "flagged_unexpectedly": 0,
+      "note": "77 payments to one seller inside 10 minutes"
+    },
+    "retry_storm_straddle": {
+      "instances": 8,
+      "suspicious": true,
+      "expected_flags": [],
+      "hit": 0,
+      "miss": 0,
+      "flagged_unexpectedly": 0,
+      "note": "69 payments inside 10 minutes that cross an hour boundary; the hour buckets each hold fewer than 50"
+    },
+    "mint_burst": {
+      "instances": 6,
+      "suspicious": false,
+      "expected_flags": [
+        "mint_burst"
+      ],
+      "hit": 6,
+      "miss": 0,
+      "flagged_unexpectedly": 0,
+      "note": "27 registrations minted by one address inside an hour; a shape, not a harm"
+    },
+    "uri_timeout_streak": {
+      "instances": 12,
+      "suspicious": false,
+      "expected_flags": [
+        "uri_timeout_streak"
+      ],
+      "hit": 12,
+      "miss": 0,
+      "flagged_unexpectedly": 0,
+      "note": "7 failed probes and never one that answered"
+    },
+    "funding_quiet": {
+      "instances": 20,
+      "suspicious": false,
+      "expected_flags": [],
+      "hit": 0,
+      "miss": 0,
+      "flagged_unexpectedly": 0,
+      "note": "funded after registration and never pays; the ladder must leave it at L0"
+    }
+  },
+  "ladder": {
+    "agents": 2659,
+    "agree": 2659,
+    "by_expected_level": {
+      "0": {
+        "agents": 1494,
+        "agree": 1494
+      },
+      "7": {
+        "agents": 982,
+        "agree": 982
+      },
+      "8": {
+        "agents": 57,
+        "agree": 57
+      },
+      "9": {
+        "agents": 126,
+        "agree": 126
+      }
+    },
+    "disagreements": []
+  },
+  "passthrough": {
+    "cases": 10,
+    "agree": 10,
+    "detail": [
+      {
+        "case": "own balance spent (one leg out)",
+        "expected": false,
+        "got": false,
+        "ok": true
+      },
+      {
+        "case": "exact hop in and out",
+        "expected": true,
+        "got": true,
+        "ok": true
+      },
+      {
+        "case": "router skim 0.5%",
+        "expected": true,
+        "got": true,
+        "ok": true
+      },
+      {
+        "case": "skim 1.9% (inside tolerance)",
+        "expected": true,
+        "got": true,
+        "ok": true
+      },
+      {
+        "case": "skim 2.5% (outside tolerance)",
+        "expected": false,
+        "got": false,
+        "ok": true
+      },
+      {
+        "case": "USDT in, USDC out, same size (a swap)",
+        "expected": true,
+        "got": true,
+        "ok": true
+      },
+      {
+        "case": "partial forward 60%",
+        "expected": false,
+        "got": false,
+        "ok": true
+      },
+      {
+        "case": "received only (nothing out)",
+        "expected": false,
+        "got": false,
+        "ok": true
+      },
+      {
+        "case": "two legs in, one out, equal total",
+        "expected": true,
+        "got": true,
+        "ok": true
+      },
+      {
+        "case": "unrelated legs only",
+        "expected": false,
+        "got": false,
+        "ok": true
+      }
+    ]
+  },
+  "fidelity": {
+    "counted_spending_tables": 236166.63,
+    "counted_spending_generator": 236166.63,
+    "counted_events": 41419,
+    "match": true
+  },
+  "floor": [
+    {
+      "band": "under 10 cents",
+      "harmful_takes": 11,
+      "live_drain_rule": 0,
+      "swept_to_unit": 10,
+      "sweep_collector": 5,
+      "either_candidate": 10
+    },
+    {
+      "band": "10 cents to 1 dollar",
+      "harmful_takes": 69,
+      "live_drain_rule": 0,
+      "swept_to_unit": 62,
+      "sweep_collector": 37,
+      "either_candidate": 69
+    },
+    {
+      "band": "1 to 10 dollars",
+      "harmful_takes": 22,
+      "live_drain_rule": 0,
+      "swept_to_unit": 16,
+      "sweep_collector": 15,
+      "either_candidate": 22
+    },
+    {
+      "band": "10 to 50 dollars",
+      "harmful_takes": 23,
+      "live_drain_rule": 0,
+      "swept_to_unit": 14,
+      "sweep_collector": 7,
+      "either_candidate": 16
+    },
+    {
+      "band": "50 to 250 dollars",
+      "harmful_takes": 10,
+      "live_drain_rule": 0,
+      "swept_to_unit": 10,
+      "sweep_collector": 3,
+      "either_candidate": 10
+    },
+    {
+      "band": "250 dollars and more",
+      "harmful_takes": 39,
+      "live_drain_rule": 25,
+      "swept_to_unit": 16,
+      "sweep_collector": 2,
+      "either_candidate": 17
+    }
+  ],
+  "sizes": {
+    "counted_payments": 41419,
+    "median_payment_usd": 0.04152,
+    "payments_under_10_cents": 0.8227,
+    "payments_under_1_usd": 0.9082,
+    "payments_250_usd_and_more": 0.003,
+    "wallets": 1165,
+    "median_wallet_usd": 0.108443,
+    "wallets_under_1_usd": 0.7631,
+    "wallets_under_20_usd": 0.8601,
+    "wallets_250_usd_and_more": 0.0412
+  },
+  "candidate_rules": {
+    "collector": {
+      "MIN_WALLETS": 5,
+      "MIN_ONE_SHOT_SHARE": 0.6,
+      "MAX_MODE_SHARE": 0.4,
+      "SILENCE": "7 days",
+      "WINDOW": "60 days",
+      "MIN_HISTORY": 1
+    },
+    "swept": {
+      "MIN_USD": 0.01,
+      "MIN_HISTORY": 3,
+      "SILENCE": "7 days",
+      "WINDOW": "60 days",
+      "MAX_MODE_SHARE": 0.4,
+      "LEFT_MAX": 0.000001
+    }
+  }
+}

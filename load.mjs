@@ -8,7 +8,7 @@
    nothing here can reach the live database, because the database name is fixed here and is never
    "afg". */
 import pg from "pg";
-import { readFileSync } from "node:fs";
+import { readFileSync, existsSync } from "node:fs";
 import { resolve, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -65,6 +65,10 @@ for (const t of transfers) {
 out.money_events = await insert("money_events", ["event_id", "actor_id", "kind", "rail", "from_caip10", "to_id", "amount_usd", "asset", "tx", "block_time", "confidence", "source", "pre_registration", "pass_through", "pass_checked_at", "log_index"], events, (r) => r);
 out.balances = await insert("sim_balance_before", ["tx", "wallet", "usd", "usd_after"], transfers.filter((t) => t.from_agent_id && t.balance_before != null), (t) => [t.tx, CHAIN + ":" + t.from_wallet, t.balance_before, t.balance_after]);
 out.probes = await insert("probes", ["actor_id", "endpoint", "ok", "http_status", "protocol", "rtt_ms", "error_class", "at"], probes, (p) => [p.actor_id, p.endpoint, p.ok, p.http_status, p.protocol, p.rtt_ms, p.error_class, p.at]);
+/* what each outside address is (2 Dec 2026; runs made before that date have no such file and load as before) */
+await pool.query("CREATE TABLE IF NOT EXISTS sim_receiver_kind (caip10 text PRIMARY KEY, kind text NOT NULL, role text)");
+await pool.query("TRUNCATE sim_receiver_kind");
+if (existsSync(resolve(dir, "receivers.jsonl"))) out.receivers = await insert("sim_receiver_kind", ["caip10", "kind", "role"], rows("receivers.jsonl"), (r) => [CHAIN + ":" + r.wallet, r.kind, r.role]);
 
 /* loader fidelity: counted spending in the tables must equal the generator's own total */
 const { rows: chk } = await pool.query("SELECT round(sum(amount_usd), 2)::float8 AS usd FROM money_events WHERE kind = 'PAY' AND NOT pre_registration AND NOT pass_through");

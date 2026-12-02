@@ -126,6 +126,30 @@ if (D.slowDrainsEmptied) {
   await candidate("slow_drain_72h_emptied_80pct", "drain_pattern", await D.slowDrainsEmptied(pool, { asOf, balanceAt, limit: BIG, ...LB }),
     (r) => { const p = inst.get(txInst.get(r.first_tx)) || null; return { p, detail: { actor: r.actor_id, payee: r.to_id, usd: +Number(r.usd).toFixed(2), payments: r.payments, fraction_of_balance: r.fraction_of_balance, typology: p ? p.typology : txTyp.get(r.first_tx) } }; });
 }
+/* ---- candidates of 2 December 2026: shape rules for the sizes agents really use (lib/candidates.mjs).
+   They run only on a run that carries receivers.jsonl, so reports of older runs stay as they were. ---- */
+const CA = await import(pathToFileURL(resolve(HERE, "lib/candidates.mjs")).href);
+let floor = null, sizes = null, hasKinds = false;
+try { hasKinds = (await pool.query("SELECT count(*)::int AS n FROM sim_receiver_kind")).rows[0].n > 0; } catch { hasKinds = false; }
+if (hasKinds) {
+  const byReceiver = new Map(patterns.filter((p) => p.receiver).map((p) => [p.receiver, p]));
+  const swept = await CA.sweptToUnit(pool, { asOf });
+  await candidate("swept_to_unit", "swept_to_unit", swept, (r) => { const p = inst.get(txInst.get(r.tx)) || null; return { p, detail: { actor: r.actor_id, tx: r.tx, usd: +Number(r.amount_usd).toFixed(6), receiver: r.to_id, typology: p ? p.typology : txTyp.get(r.tx) } }; });
+  const coll = await CA.sweepCollectors(pool, { asOf });
+  await candidate("sweep_collector", "sweep_collector", coll, (r) => { const p = byReceiver.get(r.to_id) || null; return { p, detail: { receiver: r.to_id, wallets: r.one_shot, payers: r.payers, usd: +Number(r.usd).toFixed(2), median_usd: +Number(r.median_usd).toFixed(4), typology: p ? p.typology : "normal" } }; });
+  /* no live rule carries these two flags: in the shapes table their hit and miss columns count the candidates */
+  for (const k of ["swept_to_unit", "sweep_collector"]) for (const h of candidates[k].detail.hit) caught.add(h.instance + "|" + k);
+  /* the floor: of the payments labelled as a harmful take, how many does each rule see, by size? */
+  const harmful = transfers.filter((t) => t.is_drain && t.counts_as_spent);
+  const liveTx = new Set(found.drain_pattern.map((r) => r.tx)), sweptTx = new Set(swept.map((r) => r.tx)), collTx = new Set(coll.flatMap((r) => r.txs));
+  floor = CA.BANDS.map(([, , label], i) => { const b = harmful.filter((t) => CA.bandOf(t.amount) === i);
+    return { band: label, harmful_takes: b.length, live_drain_rule: b.filter((t) => liveTx.has(t.tx)).length, swept_to_unit: b.filter((t) => sweptTx.has(t.tx)).length, sweep_collector: b.filter((t) => collTx.has(t.tx)).length, either_candidate: b.filter((t) => sweptTx.has(t.tx) || collTx.has(t.tx)).length }; });
+  /* what this run's wallets hold and pay, to hold against the live ledger's figures */
+  const counted = transfers.filter((t) => t.counts_as_spent).map((t) => t.amount).sort((a, b) => a - b), held = agents.filter((a) => a.expected_features && a.expected_features.counted_pays >= 1).map((a) => a.final_balance).sort((a, b) => a - b);   // wallets that paid at least once, as on the live ledger's reading
+  const q = (arr, p) => (arr.length ? arr[Math.min(arr.length - 1, Math.floor(p * arr.length))] : null), share = (arr, f) => +(arr.filter(f).length / Math.max(1, arr.length)).toFixed(4);
+  sizes = { counted_payments: counted.length, median_payment_usd: q(counted, 0.5), payments_under_10_cents: share(counted, (x) => x < 0.1), payments_under_1_usd: share(counted, (x) => x < 1), payments_250_usd_and_more: share(counted, (x) => x >= 250),
+    wallets: held.length, median_wallet_usd: q(held, 0.5), wallets_under_1_usd: share(held, (x) => x < 1), wallets_under_20_usd: share(held, (x) => x < 20), wallets_250_usd_and_more: share(held, (x) => x >= 250) };
+}
 /* layering: the detectors that did not exist before the synthetic data did */
 const LY = await import(pathToFileURL(resolve(pulse, "lib/layering.mjs")).href).catch(() => null);
 let layering = null;
@@ -258,7 +282,7 @@ const fidelity = { counted_spending_tables: chk[0].usd, counted_spending_generat
 
 const report = { run: run.config.general, generated_at: run.generated_at, validated_at: new Date().toISOString(), as_of: asOf, detector_code: pulseLabel, drain_lookback: LB.lookback || "detector default", counts: run.counts, detector_ms: detectorMs,
   rules: { DRAIN_MULT: D.DRAIN_MULT, DRAIN_MIN_USD: D.DRAIN_MIN_USD, DRAIN_MIN_HISTORY: D.DRAIN_MIN_HISTORY, DRAIN_LOOKBACK: D.DRAIN_LOOKBACK, RETRY_MIN: D.RETRY_MIN, RETRY_WINDOW: D.RETRY_WINDOW, SYBIL_MIN_PER_HOUR: D.SYBIL_MIN_PER_HOUR, STREAK_MIN: D.STREAK_MIN },
-  detectors, candidates, layering, poisoning, typologies, ladder, passthrough, fidelity };
+  detectors, candidates, layering, poisoning, typologies, ladder, passthrough, fidelity, ...(floor ? { floor, sizes, candidate_rules: { collector: CA.COLLECTOR, swept: CA.SWEPT } } : {}) };
 writeFileSync(resolve(dir, "report.json"), JSON.stringify(report, null, 2) + "\n");
 
 /* ---- the human-readable report ---- */
@@ -278,6 +302,18 @@ if (Object.keys(candidates).length) {
   for (const [n, c] of Object.entries(candidates)) L.push("| " + n + " | " + c.kind + " | " + c.expected + " | " + c.hit + " | " + c.miss + " | " + c.false_alarm + (Object.keys(c.false_alarms_by_shape).length ? " (" + Object.entries(c.false_alarms_by_shape).map(([s, k]) => s + " x" + k).join(", ") + ")" : "") + " | " + c.unexpected_catch + (Object.keys(c.unexpected_catches_by_shape).length ? " (" + Object.entries(c.unexpected_catches_by_shape).map(([s, k]) => s + " x" + k).join(", ") + ")" : "") + " | " + pct(c.precision) + " | " + pct(c.recall) + " |");
   if (layering) L.push("", "Layering ran over " + layering.edges.toLocaleString("en-US") + " agent-to-agent edges (loaded in " + layering.load_ms + " ms; " + Object.entries(layering.ms).map(([k, v]) => k + " " + v + " ms").join(", ") + "). A layering candidate's \"expected\" column counts the injected instances of that AMLSim shape.");
   L.push("");
+}
+if (floor) {
+  const p1 = (x) => (100 * x).toFixed(1) + "%";
+  L.push("## Sizes", "", "What this run's wallets hold and pay, beside the live ledger as read on 2 December 2026 (3.16 million counted payments of 90 days, confirmed on a random sample of 399 payments read from the chain; 7,986 agent wallets). The live wallet figures count stablecoins and gas ETH together; in USDC alone the median of 400 random wallets read from the chain was 0.006 USD.", "",
+    "| | this run | live ledger |", "|---|---|---|",
+    "| median counted payment | " + sizes.median_payment_usd + " USD | 0.045 USD |", "| payments under 10 cents | " + p1(sizes.payments_under_10_cents) + " | 81.7% |", "| payments under 1 dollar | " + p1(sizes.payments_under_1_usd) + " | 89.9% |", "| payments of 250 USD and more | " + p1(sizes.payments_250_usd_and_more) + " | 0.2% |",
+    "| median holding of a wallet that paid at least once (end of run) | " + sizes.median_wallet_usd + " USD | 0.25 USD with gas ETH, 0.006 USD in USDC |", "| wallets under 1 dollar | " + p1(sizes.wallets_under_1_usd) + " | 80.6% |", "| wallets under 20 dollars | " + p1(sizes.wallets_under_20_usd) + " | 90.9% |", "| wallets with 250 USD and more | " + p1(sizes.wallets_250_usd_and_more) + " | 1.7% |", "",
+    "## The floor: which harmful takes each rule can see, by size", "",
+    "Every payment labelled as a harmful take, by its size. The live drain rule looks at " + D.DRAIN_MIN_USD + " USD and more. The two candidates have no size floor above one cent; they need the wallet's silence afterwards, so a take in the last seven days of the run is outside their reach.", "",
+    "| size of the take | harmful takes | live drain rule | swept_to_unit | sweep_collector | either candidate |", "|---|---|---|---|---|---|");
+  for (const f of floor) L.push("| " + f.band + " | " + f.harmful_takes + " | " + f.live_drain_rule + " | " + f.swept_to_unit + " | " + f.sweep_collector + " | " + f.either_candidate + " |");
+  L.push("", "A hit of sweep_collector on an own_cashout instance is the shape being found, not a harm: an operator that moves its own wallets' balances to one address looks exactly like a thief's collector, and only the label knows the difference. No live rule carries the flags swept_to_unit and sweep_collector: in the shapes table below, their hit and miss columns count the two candidates.", "");
 }
 L.push("## Shapes", "", "| shape | instances | suspicious | expected flag | hit | miss | flagged unexpectedly | what it is |", "|---|---|---|---|---|---|---|---|");
 for (const [t, v] of Object.entries(typologies)) L.push("| " + t + " | " + v.instances + " | " + (v.suspicious ? "yes" : "no") + " | " + (v.expected_flags.join(", ") || "none") + " | " + v.hit + " | " + v.miss + " | " + v.flagged_unexpectedly + " | " + v.note + " |");

@@ -1,0 +1,302 @@
+{
+  "generator": "amlsim-agentic 0.1.0",
+  "generated_at": "2026-12-02T14:21:43.975Z",
+  "config": {
+    "general": {
+      "random_seed": 20261202,
+      "simulation_name": "afg-2k-micro",
+      "total_steps": 1440,
+      "step_minutes": 60,
+      "base_date": "2026-10-03T00:00:00Z"
+    },
+    "_about": "Wallets and payments at the sizes read on the live ledger on 2 December 2026: median counted payment 0.045 USD (3,161,852 payments of 90 days; confirmed on 399 payments read from the chain), median agent wallet 0.25 USD counting gas ETH and 0.006 USD in USDC alone. Band shares below are the measured ones (stablecoins and gas together); inside a band the draw is uniform, which the real ledger is not. Sellers here have no price lists.",
+    "default": {
+      "min_amount": 0.01,
+      "max_amount": 0.1,
+      "min_accounts": 2,
+      "max_accounts": 6,
+      "min_period": 24,
+      "max_period": 240,
+      "schedule_id": 1,
+      "is_sar": true,
+      "margin_ratio": 0.1
+    },
+    "population": {
+      "agents": 2000,
+      "minters": 60,
+      "sellers": 300,
+      "routers": 12,
+      "funders": 20,
+      "registration_spread": 0.5,
+      "stops_share": 0.4,
+      "probed_share": 0.3,
+      "first_token_id": 400000,
+      "balance_bands": [
+        {
+          "name": "under 1 cent",
+          "share": 0.257,
+          "kind": "hot"
+        },
+        {
+          "name": "1 cent to 1 dollar",
+          "share": 0.549,
+          "kind": "float",
+          "min": 0.01,
+          "max": 1
+        },
+        {
+          "name": "1 to 10 dollars",
+          "share": 0.087,
+          "kind": "float",
+          "min": 1,
+          "max": 10
+        },
+        {
+          "name": "10 to 250 dollars",
+          "share": 0.09,
+          "kind": "funded",
+          "min": 10,
+          "max": 250
+        },
+        {
+          "name": "250 dollars and more",
+          "share": 0.017,
+          "kind": "funded",
+          "min": 250,
+          "max": 600
+        }
+      ]
+    },
+    "afg_rules": {
+      "drain_mult": 5,
+      "drain_min_usd": 250,
+      "drain_min_history": 3,
+      "drain_lookback_days": 30,
+      "retry_min": 50,
+      "retry_window_s": 600,
+      "burst_min_per_hour": 25,
+      "streak_min": 5,
+      "sweep_window_days": 53,
+      "sweep_end_margin_days": 8
+    },
+    "normal_models": [
+      {
+        "count": 650,
+        "type": "x402_micro",
+        "rare_seller_share": 0.03,
+        "min_accounts": 5,
+        "max_accounts": 60,
+        "min_amount": 0.001,
+        "max_amount": 0.01
+      },
+      {
+        "count": 1000,
+        "type": "x402_micro",
+        "rare_seller_share": 0.03,
+        "min_accounts": 5,
+        "max_accounts": 60,
+        "min_amount": 0.01,
+        "max_amount": 0.1
+      },
+      {
+        "count": 165,
+        "type": "x402_micro",
+        "rare_seller_share": 0.03,
+        "min_accounts": 5,
+        "max_accounts": 60,
+        "min_amount": 0.1,
+        "max_amount": 1
+      },
+      {
+        "count": 150,
+        "type": "periodical",
+        "min_accounts": 3,
+        "max_accounts": 12,
+        "min_period": 72,
+        "max_period": 720,
+        "min_amount": 1,
+        "max_amount": 10,
+        "main_from": "mid",
+        "pay_only_sellers": true
+      },
+      {
+        "count": 200,
+        "type": "fan_out",
+        "min_accounts": 3,
+        "max_accounts": 8,
+        "min_amount": 1,
+        "max_amount": 10,
+        "main_from": "mid",
+        "pay_only_sellers": true
+      },
+      {
+        "count": 325,
+        "type": "single",
+        "min_amount": 1,
+        "max_amount": 10,
+        "main_from": "mid",
+        "pay_only_sellers": true
+      },
+      {
+        "count": 180,
+        "type": "periodical",
+        "min_accounts": 3,
+        "max_accounts": 12,
+        "min_period": 72,
+        "max_period": 720,
+        "min_amount": 10,
+        "max_amount": 50,
+        "main_from": "rich",
+        "pay_only_sellers": true
+      },
+      {
+        "count": 180,
+        "type": "fan_out",
+        "min_accounts": 3,
+        "max_accounts": 8,
+        "min_amount": 10,
+        "max_amount": 50,
+        "main_from": "rich",
+        "pay_only_sellers": true
+      },
+      {
+        "count": 440,
+        "type": "single",
+        "min_amount": 10,
+        "max_amount": 50,
+        "main_from": "rich",
+        "pay_only_sellers": true
+      },
+      {
+        "count": 120,
+        "type": "fan_out",
+        "min_accounts": 3,
+        "max_accounts": 8,
+        "min_amount": 50,
+        "max_amount": 250,
+        "main_from": "rich",
+        "pay_only_sellers": true
+      },
+      {
+        "count": 430,
+        "type": "single",
+        "min_amount": 50,
+        "max_amount": 250,
+        "main_from": "rich",
+        "pay_only_sellers": true
+      },
+      {
+        "count": 250,
+        "type": "forward",
+        "min_amount": 50,
+        "max_amount": 250,
+        "main_from": "rich",
+        "pay_only_sellers": true
+      },
+      {
+        "count": 250,
+        "type": "mutual",
+        "min_amount": 50,
+        "max_amount": 250,
+        "main_from": "rich",
+        "pay_only_sellers": true
+      },
+      {
+        "count": 140,
+        "type": "purchase",
+        "min_amount": 250,
+        "max_amount": 900,
+        "main_from": "rich",
+        "pay_only_sellers": true
+      }
+    ],
+    "alert_patterns": [
+      {
+        "count": 40,
+        "type": "sweep_unit"
+      },
+      {
+        "count": 20,
+        "type": "gasless_sweep"
+      },
+      {
+        "count": 8,
+        "type": "sweep_campaign",
+        "min_accounts": 6,
+        "max_accounts": 12
+      },
+      {
+        "count": 6,
+        "type": "own_cashout",
+        "min_accounts": 6,
+        "max_accounts": 12
+      },
+      {
+        "count": 6,
+        "type": "one_time_fee",
+        "min_accounts": 8,
+        "max_accounts": 30,
+        "min_amount": 0.5,
+        "max_amount": 5
+      },
+      {
+        "count": 4,
+        "type": "bridge_exit",
+        "min_accounts": 8,
+        "max_accounts": 30
+      },
+      {
+        "count": 4,
+        "type": "seller_stopped_buyers",
+        "min_accounts": 30,
+        "max_accounts": 90
+      },
+      {
+        "count": 25,
+        "type": "drain"
+      },
+      {
+        "count": 10,
+        "type": "drain_small"
+      },
+      {
+        "count": 10,
+        "type": "drain_known_payee"
+      },
+      {
+        "count": 15,
+        "type": "routing_hop_large"
+      },
+      {
+        "count": 15,
+        "type": "retry_storm"
+      },
+      {
+        "count": 8,
+        "type": "retry_storm_straddle"
+      },
+      {
+        "count": 6,
+        "type": "mint_burst"
+      },
+      {
+        "count": 12,
+        "type": "uri_timeout_streak"
+      },
+      {
+        "count": 20,
+        "type": "funding_quiet"
+      }
+    ]
+  },
+  "counts": {
+    "agents": 2659,
+    "transfers": 76015,
+    "patterns": 209,
+    "probes": 2063,
+    "counted_spending_usd": 236166.63,
+    "routing_usd": 40637.26
+  },
+  "sim_start": "2026-10-03T00:00:00.000Z",
+  "sim_end": "2026-12-02T00:00:00.000Z"
+}
